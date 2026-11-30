@@ -6,7 +6,9 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Cracked canopy glass now stays where it was hit, at random places all round the canopy,
+  instead of moving with you as you look around. The cracks also look more like real
+  shattered glass and stop at the frames.
 
 ## beta-2026.11.25-45 (25 November 2026)
 
