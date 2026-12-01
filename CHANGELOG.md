@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.01-49 (1 December 2026)
+
 - Water looks real now: it reflects the sky, long swells roll across it, the sun (or moon)
   throws a glittering path on it, and near the shore you can see through the shallows to the
   sand and rocks below. Splashes are bigger, with spray, mist and foam.
