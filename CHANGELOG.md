@@ -6,7 +6,18 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Paratroopers now take a town or works only if more than half of them land close to it.
+  Men shot in their chutes, blown away by the wind or landed in the water count against
+  the drop.
+- The planes look much more like the real ones. The Bf 109 G has its own look: a boxy framed
+  canopy, a big round spinner, a chin oil cooler and gun bulges. The Ju 52 is slab-sided and
+  corrugated, and the Ju 88 has its own model with the framed glass nose. The Hurricane,
+  Fw 190 A and D-9, Mustang, Zero and B-25 were reshaped after period drawings: tails, noses,
+  the B-25's gull wing, long engine nacelles and twin fins.
+- Planes carry their real national markings: RAF roundels, the American star and bars, the
+  German cross and the Japanese hinomaru.
+- No more tile pattern on the planes, and the transport's windows and door no longer stick out.
+- In the PLANES display, the big planes stand on the ground instead of hovering.
 
 ## beta-2026.12.01-49 (1 December 2026)
 
