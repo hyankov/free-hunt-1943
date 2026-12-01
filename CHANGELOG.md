@@ -6,7 +6,15 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Explosions are bigger and more spectacular: a larger fireball, burning debris flung out on
+  arcs trailing flame and smoke, and on the ground a ring of dust racing out from the blast.
+- Steam trains and ships smoke much more: a locomotive under way trails a big dark plume, and
+  destroyers and carriers leave a long, thick funnel smoke trail you can spot from afar.
+- Avalanches leave a white trail of snow down the slope behind them.
+- Now and then a sunrise or sunset is vivid: a red-orange sky low towards the sun, a pink belt
+  opposite, coloured clouds and a red afterglow.
+- Dogfight: the radio is chattier, keeping you up to date with the fight. New OPTIONS > GAME >
+  RADIO CALLS switch, and radio calls now sound like real radio static.
 
 ## beta-2026.12.01-46 (1 December 2026)
 
