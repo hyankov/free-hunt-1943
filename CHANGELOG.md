@@ -9,6 +9,51 @@ downloaded, from the [Releases](../../releases) page.
 - Cracked canopy glass now stays where it was hit, at random places all round the canopy,
   instead of moving with you as you look around. The cracks also look more like real
   shattered glass and stop at the frames.
+- New menus: the game now starts at a main menu over the plane showroom, with no world loaded.
+  START offers FREE HUNT (CONTINUE your saved world, or NEW WORLD, which asks first if you have a
+  save) or DOGFIGHT. The plane you pick on the main menu is the one you fly. EXIT TO MAIN MENU
+  saves your Free Hunt world. The main menu's MAP shows your saved world.
+- Flight model: how hard you can turn now depends on your speed, up to 8 g. The tightest turns are
+  around 370 km/h and fast planes turn wider. Pulling too hard when slow stalls the wing (buffet
+  and a STALL - EASE OFF warning), and a deep stall drops the nose and a wing. The enemy flies by
+  the same rules. Landing speeds are unchanged.
+- Enemy fighters that get on your tail now track you and shoot properly, but like men, not
+  machines: their aim wanders, they react late to your turns and now and then misjudge the lead.
+  Aces are better, but they make mistakes too.
+- Radio calls: our planes, convoys, trains, ships, guns and towns within 15 km now call out what
+  is happening to them (engaging, a bandit on someone's tail, hit, bailing out, bombs away and
+  so on) in the message feed, without spamming it. The speaker is marked on the HUD and radar,
+  and the big map shows the last call when you open it.
+- Planes that go down now leave burnt-out wrecks. One blown apart in the air falls in pieces and
+  goes off again where it hits; whole crashes lie where they hit. Wrecks stay until you look away.
+- The air brake takes 20% off the throttle each time you press it in the air.
+- You are no longer credited with kills you had nothing to do with: a plane counts as yours only
+  if you struck the last blow or did at least half of its damage.
+- Flak and searchlights no longer see you or shoot at you through hills, and searchlight beams no
+  longer cut through mountains.
+- Sea cliffs: the white chalk walls that kept shifting are replaced by weathered rock faces over a
+  pale scree slope (black basalt on the volcanic isles). Worlds are regenerated once for this.
+- Dogfight: the islands are 25% bigger and no longer round, with bays and headlands, and the
+  airfields are further apart.
+- Far storms now look solid from every side instead of turning to face you like a flat picture.
+- When a bridge is dropped, the vehicles on it fall with it, and the ones behind that can't stop
+  in time roll in after them. Road and railway bridges behave the same.
+- Wings now hit trees and cacti, yours and the AI's, on the ground and when flying very low.
+- Hangars, planes, lights, smoke and tracers are now hidden in a fog bank like everything else.
+- Bailing out switches to the outside view until the chute opens; after you respawn you get back
+  the view you had.
+- AI pilots take as long to bail out as you do.
+- Carrier deck: you can turn round on a held brake, and rolling off the end of the deck no longer
+  blows you up.
+- Mesa tops are smooth ground: landing on one no longer damages you.
+- Ground crew now mend broken parts as the repair goes, so REPAIR 100% means a whole plane with a
+  working engine.
+- Career: losing a rank now takes merit away, so you can earn the rank back.
+- The windsock hangs limp in calm air, and fair-weather wind now comes and goes, sometimes calm.
+- Carriers have a proper big island, gun houses, a crane and deck crew, closer to the real thing.
+- The quick map (held button) keeps its zoom when you let go, and the zones of influence show by
+  its own zoom. The MAP can always zoom out to the zones.
+- The propeller no longer flashes a black disc for a frame as it spins up or down.
 
 ## beta-2026.11.25-45 (25 November 2026)
 
