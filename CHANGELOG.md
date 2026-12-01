@@ -6,7 +6,21 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Trains now vary in length with their line: short local trains between towns, long goods
+  trains on long lines. Longer trains may carry a flak wagon with a four-barrel AA gun that
+  shoots back (sometimes one at each end).
+- Green country no longer looks repetitive from the air: farmland comes in districts with
+  their own field sizes and furrow directions, woods thicken and thin from region to region,
+  and the meadows change shade across the land.
+- Dogfights look more like an old WW2 film: a hit plane's smoke hangs in the sky as a long
+  trail and a falling one draws its black arc to the ground, firing fighters stream gun
+  smoke, more tracers, a plane tearing past close by (or its wash) jolts you, and your own
+  guns shake the view. Enemy fighters come back round for another pass sooner.
+- Running over a man in a parachute now splashes blood on the canopy glass itself (it stays
+  on the windscreen as you look around and streaks in the airflow) and, for a while, on your
+  wings and nose. Rain washes it off.
+- Dogfight: the end screen has an old-school chalk scoreboard with every pilot's plane, kills
+  (as tally marks), damage done and gun accuracy, plus each side's totals.
 
 ## beta-2026.12.01-47 (1 December 2026)
 
