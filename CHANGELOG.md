@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.01-50 (1 December 2026)
+
 - Paratroopers now take a town or works only if more than half of them land close to it.
   Men shot in their chutes, blown away by the wind or landed in the water count against
   the drop.
