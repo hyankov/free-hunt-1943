@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.01-48 (1 December 2026)
+
 - Trains now vary in length with their line: short local trains between towns, long goods
   trains on long lines. Longer trains may carry a flak wagon with a four-barrel AA gun that
   shoots back (sometimes one at each end).
