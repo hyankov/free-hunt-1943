@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.01-47 (1 December 2026)
+
 - Explosions are bigger and more spectacular: a larger fireball, burning debris flung out on
   arcs trailing flame and smoke, and on the ground a ring of dust racing out from the blast.
 - Steam trains and ships smoke much more: a locomotive under way trails a big dark plume, and
