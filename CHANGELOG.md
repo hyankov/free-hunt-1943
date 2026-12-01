@@ -6,7 +6,19 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Water looks real now: it reflects the sky, long swells roll across it, the sun (or moon)
+  throws a glittering path on it, and near the shore you can see through the shallows to the
+  sand and rocks below. Splashes are bigger, with spray, mist and foam.
+- Flying fast and low over water leaves a misty trail behind a plane; fly through someone's
+  mist and your windscreen gets wet, with drops that stick to the glass and run in the airflow.
+- Desert and snow country no longer look repetitive from the air: sand changes colour from
+  region to region, with gravel plains, white dry lake beds and scrub; snow country has woods
+  of every size, open snowfields, wind-scoured heights and valleys thawing through.
+- Mountains look better: different kinds of rock with layered beds, lit ribs and shadowed
+  gullies (snow lying in them in cold country), and steep faces no longer look smeared.
+- Shot-down planes no longer all fall the same way: some snap-roll, some go into a spin or a
+  flat spin, some tumble end over end, partly by chance and partly by what was hit. Your own
+  plane may spin in too when you are shot down.
 
 ## beta-2026.12.01-48 (1 December 2026)
 
