@@ -6,7 +6,11 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Jets now start like jets: the starter's rising whine, igniter ticks and a soft whoomp as the
+  fuel lights, instead of a piston engine's pops. A jet whose engine is off no longer keeps
+  pushing: it glides like any other plane.
+- The radio icon on the HUD shows only for a speaker you could actually see: a plane or unit
+  close enough to have its green box, or a town, works or airfield within view range.
 
 ## beta-2026.12.02-52 (2 December 2026)
 
