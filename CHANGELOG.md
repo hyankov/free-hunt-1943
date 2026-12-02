@@ -6,7 +6,24 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Jets. The Gloster Meteor F.3 joins our side and you can fly it in Free Hunt and DOGFIGHT.
+  It tops out at 959 km/h and keeps pulling at speed, but it is sluggish when slow, its
+  engines take about 4 seconds to spool up, it turns wide and burns fuel fast. Now and then
+  (about one fighter in 25) the enemy sends up a Me 262, the fastest plane in the sky. Both
+  have their own turbine sound. New achievement: SWALLOW HUNTER.
+- The B-17 Flying Fortress flies with us: escort tasks bring a box of four, and now and then
+  a box of three passes over on its way to the front. It has top, tail and ball turrets.
+- Planes with more than one engine (B-17, Ju 52, B-25, Ju 88, yours too) lose their engines
+  one by one: a hit engine smokes and loses power, a dead one stops its propeller. The plane
+  flies on, slower, and only glides once every engine is gone. Your own bomber pulls toward
+  the dead side. New tasks: CRIPPLED FORTRESS and FORTRESSES HOME.
+- Tanks now look like what they are: Shermans and T-34s for us, Panzer IVs and Tigers for
+  them, and anti-aircraft half-tracks in the columns. Tigers are tough. Some convoys are tank
+  columns, and a tank stuck behind a wreck drives round it through the trees, knocking them
+  down. New task: STOP THE TANKS. New achievements: TIGER HUNT and ROAD CLOSED.
+- Coastal defences: concrete bunkers by the water and heavy guns behind them along many
+  shores. They fire at ships and at planes, and destroyers shell them back. New task: CLEAR
+  THE BEACHES, knock out a battery while our destroyers wait offshore for the landing.
 
 ## beta-2026.12.01-50 (1 December 2026)
 
