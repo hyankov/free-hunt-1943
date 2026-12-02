@@ -6,7 +6,12 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- The Meteor no longer sinks into the ground in the PLANES preview; every fighter now stands
+  on its own wheels there.
+- A Meteor you pick now stays your Selected Aircraft after you restart the game (it used to
+  go back to the Spitfire).
+- DOGFIGHT: both teams always have the same number of jets. Fly the Meteor and one of
+  their aces comes up in a Me 262.
 
 ## beta-2026.12.02-51 (2 December 2026)
 
