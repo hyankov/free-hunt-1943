@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.02-51 (2 December 2026)
+
 - Jets. The Gloster Meteor F.3 joins our side and you can fly it in Free Hunt and DOGFIGHT.
   It tops out at 959 km/h and keeps pulling at speed, but it is sluggish when slow, its
   engines take about 4 seconds to spool up, it turns wide and burns fuel fast. Now and then
