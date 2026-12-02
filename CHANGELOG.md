@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.02-53 (2 December 2026)
+
 - Jets now start like jets: the starter's rising whine, igniter ticks and a soft whoomp as the
   fuel lights, instead of a piston engine's pops. A jet whose engine is off no longer keeps
   pushing: it glides like any other plane.
