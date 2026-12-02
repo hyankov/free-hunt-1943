@@ -6,7 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- DOGFIGHT islands: mountains near the coast now slope down to the sea instead of ending in a
+  sheer wall with smeared, stripy texture at the shore. Most noticeable on the winter islands.
+- DOGFIGHT scoreboard: the numbers are in the normal game font again, so they are easy to
+  read; only the kill tallies stay in chalk.
 
 ## beta-2026.12.02-53 (2 December 2026)
 
