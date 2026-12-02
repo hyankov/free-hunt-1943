@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.02-52 (2 December 2026)
+
 - The Meteor no longer sinks into the ground in the PLANES preview; every fighter now stands
   on its own wheels there.
 - A Meteor you pick now stays your Selected Aircraft after you restart the game (it used to
