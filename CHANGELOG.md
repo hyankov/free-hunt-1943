@@ -6,7 +6,17 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- DOGFIGHT: our pilots' boxes show their call signs, with their rank as an insignia in front.
+  Enemy planes read FIGHTER from afar and their model up close, with only the rank insignia
+  (their call signs aren't known to us). Rank words are gone from Free Hunt's plane labels too.
+- DOGFIGHT: both airfields are always full bases with a long paved runway.
+- DOGFIGHT: flying the Meteor, the scoreboard no longer lists you as an FW 190 D-9.
+- In the cockpit view the gun heat bar always sits on the bottom edge of the gunsight glass.
+- Mesas and rock formations no longer vanish or show through the ground ahead of it.
+- Grass field strips now stand out clearly from the ground around them.
+- Fighters in a steep turn look further round it, so they no longer fly into a peak side-on.
+- Rockets on a road bridge with a dipping deck now bring it down.
+- A new trailer: take-off, a train calls for fighters, shot down, bail out.
 
 ## beta-2026.12.08-55 (8 December 2026)
 
