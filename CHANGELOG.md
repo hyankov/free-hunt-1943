@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.08-59 (8 December 2026)
+
 - Air raid sirens: towns, cities, works and paved airfields sound the alert when enemy bombers or
   para transports come near, and the all clear afterwards. Ours wail like the British two-tone
   siren, theirs like the German one; you hear them from afar, late by the distance. A field whose
