@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.08-58 (8 December 2026)
+
 - New ABOUT page on the main menu: the game's GitHub address, your version next to the latest
   one, and CHECK FOR UPDATES / UPDATE buttons. The main menu now just hints when a new version
   is out and points you to ABOUT.
