@@ -10,9 +10,9 @@ from dawn to starry night. Hunt whatever you find down there and up there. There
 over and nobody tells you what to do: it is a sandbox, and we will let you discover the rest
 for yourself.
 
-[![Watch the trailer](docs/trailer.jpg)](docs/free-hunt-1943-trailer.mp4)
+Preview:
+https://github.com/user-attachments/assets/b94cc587-4ffa-4566-9a1f-676d9cb2368c
 
-**[Watch the trailer](docs/free-hunt-1943-trailer.mp4)** (3 min) or **[download it](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (MP4, 10 MB).
 
 | | |
 |---|---|
