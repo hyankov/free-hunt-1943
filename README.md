@@ -4,16 +4,19 @@
 
 A free arcade WW2 air combat game for the **R36S** (PortMaster) and **Android**.
 
-Climb into a Spitfire, Mustang, Thunderbolt or Zero and fly as long as you like over an endless world that is new every
+Climb into a Spitfire, Hurricane, Mustang, Thunderbolt or even a Meteor jet and fly as long as you like over an endless world that is new every
 time: green highlands, desert canyons, snowy peaks and open sea, through changing weather
 from dawn to starry night. Hunt whatever you find down there and up there. There is no game
 over and nobody tells you what to do: it is a sandbox, and we will let you discover the rest
 for yourself.
 
+[![Watch the trailer](docs/trailer.jpg)](docs/free-hunt-1943-trailer.mp4)
+
 | | |
 |---|---|
-| ![Mountains](docs/mountains.png) | ![Enemy fighter down](docs/combat.png) |
-| ![Thunderstorm](docs/storm.png) | ![Desert and snow](docs/desert-snow.png) |
+| ![Dusk over the hills](docs/sunset.png) | ![Dogfight](docs/dogfight.png) |
+| ![B-17s under attack](docs/fortresses.png) | ![Rockets on a tank column](docs/rockets.png) |
+| ![Into a thunderstorm](docs/storm.png) | ![An airfield from above](docs/airfield.png) |
 
 > This repository is for players: downloads (on the Releases page) and the place to report
 > bugs and share ideas. The game is in beta, so expect rough edges and please tell us about them.
