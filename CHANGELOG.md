@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.08-60 (8 December 2026)
+
 - Parked planes at airfields now get HUD boxes too: ours green, theirs red, named by type.
 - Air raid sirens only sound while there is danger nearby, stopping about 20 seconds after it
   passes, then a short all clear. They are silent after you respawn, and their volume over
