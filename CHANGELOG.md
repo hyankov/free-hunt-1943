@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.08-56 (8 December 2026)
+
 - DOGFIGHT: our pilots' boxes show their call signs, with their rank as an insignia in front.
   Enemy planes read FIGHTER from afar and their model up close, with only the rank insignia
   (their call signs aren't known to us). Rank words are gone from Free Hunt's plane labels too.
