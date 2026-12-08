@@ -10,8 +10,9 @@ from dawn to starry night. Hunt whatever you find down there and up there. There
 over and nobody tells you what to do: it is a sandbox, and we will let you discover the rest
 for yourself.
 
-Preview:
-https://github.com/user-attachments/assets/20184d4a-b580-452d-b0b8-fe33531131ae
+
+
+https://github.com/user-attachments/assets/b6b2b3dc-96f9-47b7-89a6-a1409aa702af
 
 
 
