@@ -12,6 +12,8 @@ for yourself.
 
 [![Watch the trailer](docs/trailer.jpg)](docs/free-hunt-1943-trailer.mp4)
 
+**[Watch the trailer](docs/free-hunt-1943-trailer.mp4)** (3 min) or **[download it](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (MP4, 10 MB).
+
 | | |
 |---|---|
 | ![Dusk over the hills](docs/sunset.png) | ![Dogfight](docs/dogfight.png) |
