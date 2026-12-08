@@ -12,11 +12,10 @@ for yourself.
 
 
 
-https://github.com/user-attachments/assets/1897c26d-4803-42e1-a8b6-1e247b039479
+[![Watch the teaser](docs/teaser.jpg)](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-preview.mp4)
 
-
-
-Full quality: **[download the trailer](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (MP4, 720p, 33 MB).
+The teaser: **[watch the short cut](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-preview.mp4)** (24 s) or
+**[the full teaser](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (74 s, MP4, 720p, 24 MB).
 
 
 | | |
