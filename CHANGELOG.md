@@ -6,7 +6,11 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- New ABOUT page on the main menu: the game's GitHub address, your version next to the latest
+  one, and CHECK FOR UPDATES / UPDATE buttons. The main menu now just hints when a new version
+  is out and points you to ABOUT.
+- The game checks for a new version once when it starts (it waits up to a minute for Wi-Fi).
+  OPTIONS > GAME > UPDATES AT START turns that off; the button on ABOUT still works.
 
 ## beta-2026.12.08-57 (8 December 2026)
 
