@@ -6,7 +6,9 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Ships keep clear of small islets and shores, and no longer hug the coast at the ends of their
+  routes.
+- With FREE LOOK RESET set to ON STICK, the rudder (L2/R2) no longer snaps the view back.
 
 ## beta-2026.12.08-56 (8 December 2026)
 
