@@ -6,7 +6,19 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Air raid sirens: towns, cities, works and paved airfields sound the alert when enemy bombers or
+  para transports come near, and the all clear afterwards. Ours wail like the British two-tone
+  siren, theirs like the German one; you hear them from afar, late by the distance. A field whose
+  tower is destroyed stays silent.
+- A searchlight shining straight at you dazzles you like the sun. Enemy and friendly pilots, flak
+  and ships now see by the same rules as you: night, weather, sun and searchlight glare, and
+  hills or clouds in between. At night heavy flak is aimed by radar.
+- FOE MARKERS and FRIEND MARKERS are now ON, OFF or REALISTIC (ON by default). REALISTIC only
+  boxes what you could actually make out with your own eyes.
+- Menus: all text is bigger and the same size on every screen, including the ABOUT page. On the
+  PLANES screen the plane's card fades while you turn the plane.
+- DOGFIGHT: shooting at the enemy field's guns no longer calls in fighters, and there are no
+  airfield alarms.
 
 ## beta-2026.12.08-58 (8 December 2026)
 
