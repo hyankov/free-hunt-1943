@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.08-55 (8 December 2026)
+
 - **Your saved Free Hunt world will be generated anew** on the first start: airfields were redesigned.
 - Airfields: taxiways now run from the runway ends to the hangars and parking, there are five
   different layouts, and small grass field strips (no tower, no lights, but they still refuel,
