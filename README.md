@@ -13,7 +13,7 @@ for yourself.
 Preview:
 https://github.com/user-attachments/assets/b94cc587-4ffa-4566-9a1f-676d9cb2368c
 
-Full quality: **[download the trailer](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (MP4, 44 MB).
+Full quality: **[download the trailer](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (MP4, 720p, 47 MB).
 
 
 | | |
