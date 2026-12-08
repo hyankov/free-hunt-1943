@@ -6,7 +6,47 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- **Your saved Free Hunt world will be generated anew** on the first start: airfields were redesigned.
+- Airfields: taxiways now run from the runway ends to the hangars and parking, there are five
+  different layouts, and small grass field strips (no tower, no lights, but they still refuel,
+  rearm and repair you).
+- Far roads, railways, runways and taxiways stay solid lines instead of breaking into staggered dashes.
+- Weather stays where it is on the map and changes in place over time instead of drifting
+  across it. No more anvil clouds; distant rain shows as dark towering clouds out to 16 km.
+  Clouds no longer turn with your view. Flying into or out of rain is gradual.
+- Waterfalls in mountain gorges, with spray at the foot that wets your windscreen. Flying low
+  and fast over water wets it too.
+- The terrain no longer pops as its detail changes in front of you. The MAP is sharper between
+  zoom steps. Snow and sand are less washed out, the ground's grain repeats less.
+- Bombs and rockets char the ground round their craters, tanks off the road leave tracks, felled
+  trees leave stumps.
+- Every plane's guns fire from where they really sit (eight on the P-47, six on the Mustang...),
+  and a hit can knock out a gun. The muzzle flash lights the wings, not the cockpit.
+- The view looks into your turns (OPTIONS > FLYING > LOOK INTO TURNS) and a new FREE LOOK RESET
+  setting (AUTO, NEVER, ON STICK). From the cockpit, HUD markers are hidden behind the cockpit and
+  your own airframe.
+- No flak fires at you in your parachute, and only about one enemy fighter in 10 comes for you.
+  A plane or a falling wreck that hits a man in a chute kills him, and a plane tearing past
+  shoves him with its wash.
+- Ranks for everyone: pilots on both sides, flak crews and ship captains go up in rank as they
+  shoot things down, shown with their rank name and insignia (air, army or navy style) on their
+  boxes and on the big map. Higher ranks aim better and are worth more points. A pilot of theirs
+  who fights his way up to ace is a full ace, and you may get a task to hunt him.
+- Smarter pilots: experienced ones fly real manoeuvres (high yo-yo, split-S, Immelmann, scissors)
+  and call them on the radio; pilots go to help a friend with a bandit on his tail, gang up on one
+  target and fly in pairs when there's nothing to fight. About half the fights now happen down low.
+- Flak and ships of both sides now fight each other's planes, and destroyers duel enemy ships.
+- An airfield whose control tower is destroyed goes dark and has no runway control: planes can
+  collide there, and night landings there go wrong more often.
+- Enemy calls for fighters show on the radio like ours, with a red radio icon.
+- DOGFIGHT: every pilot has a call sign on the radio and the scoreboard. Bailing out waits until
+  your chute is down; a badly hurt last man must land to win (a crash or bail-out is a draw); the
+  world pauses when the round ends.
+- Respawn: after you're shot down, crash, land in your chute or run dry, you start at a random
+  friendly airfield you've already seen on the map, 6 or 12 hours later, with the old fight gone.
+- Smaller fixes: a dead pilot's plane only smokes as hurt; your rockets clang on a hit; wrecked
+  vehicles roll to a stop and sinking ships keep their way; searchlights swing onto you over a
+  second or so; crashes on mesa tops burn there.
 
 ## beta-2026.12.02-54 (2 December 2026)
 
