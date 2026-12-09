@@ -6,7 +6,13 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- New PROFILE entry on the main menu: your call sign, CAREER and LOGBOOK in one place. The call
+  sign is now changed only there (no longer under OPTIONS > GAME).
+- Radio messages too long for the screen wrap onto a second line instead of running off the edge.
+- The map only shows a radio icon where it also shows who is speaking, and the HUD's radio icon
+  follows FOE/FRIEND MARKERS (none when markers are OFF, or for an unseen speaker in REALISTIC).
+- With the throttle at 0% the engine is off, so the plane can no longer turn on the spot.
+- Your rocket launch sounds are no longer cut off in a busy fight.
 
 ## beta-2026.12.09-61 (9 December 2026)
 
