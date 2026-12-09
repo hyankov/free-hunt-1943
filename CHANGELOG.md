@@ -6,7 +6,25 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Much more variety: enemy waves, bombers and tankers, fighter types, B-17 formations, convoys,
+  trains, ships and area tasks no longer play out the same way every time you load your world or
+  respawn. Bombers and tankers now cross the area on their own course instead of always heading
+  straight at you.
+- Nothing appears out of thin air any more: planes, convoys, trains, ships and guns arrive from
+  beyond your view distance. Fighters scrambled from an airfield you can see taxi out from their
+  parking spots and take off.
+- After going down you never restart at the same airfield twice in a row when another friendly
+  field you've discovered is in reach.
+- Respawning hours later: old crashes and fires have burnt out.
+- Pick your own call sign (asked once at first start, also under OPTIONS > GAME). The control
+  tower talks from the tower, clears you for take-off or tells you to hold short.
+- The lead pipper only shows when its target's box does; zooming the sight brings boxes and
+  labels closer too.
+- An empty tank or dead engine pulls the throttle to idle and holds it there.
+- On the ground, full rudder at idle turns the plane on the spot.
+- MAP: fully zoomed in near an airfield it shows the field's layout.
+- Cockpit gun heat bar only shows while the guns are warm.
+- Airfields refuel, rearm and repair only once you have come to a full stop (same for the AI).
 
 ## beta-2026.12.08-60 (8 December 2026)
 
