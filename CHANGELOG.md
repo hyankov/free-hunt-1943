@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.09-63 (9 December 2026)
+
 - Cleaner menus: no headings or BACK rows, a BETA badge under the title, and the ABOUT page is a
   QR code to the game's GitHub page. On phones the [A]/[B] key hints can be tapped. The main menu
   fades while you turn the plane, and PROFILE shows your call sign.
