@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.09-61 (9 December 2026)
+
 - Much more variety: enemy waves, bombers and tankers, fighter types, B-17 formations, convoys,
   trains, ships and area tasks no longer play out the same way every time you load your world or
   respawn. Bombers and tankers now cross the area on their own course instead of always heading
