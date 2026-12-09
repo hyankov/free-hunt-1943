@@ -6,7 +6,21 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Cleaner menus: no headings or BACK rows, a BETA badge under the title, and the ABOUT page is a
+  QR code to the game's GitHub page. On phones the [A]/[B] key hints can be tapped. The main menu
+  fades while you turn the plane, and PROFILE shows your call sign.
+- Grass airfields: their dirt taxiways are now clearly visible on the ground. Landed on a field,
+  the map opens zoomed on the field's plan.
+- The airfield plan on the map only appears close to a field with the map aimed at it, and no
+  longer drags the map's view towards the airfield.
+- Parachutes swing: a plane buzzing past or a strong wind makes the canopy wobble and throws the
+  man about, and gusts blow him off course.
+- Sun and searchlight glare: when you are truly blinded the view washes out white, and in
+  REALISTIC marker mode the boxes disappear then too. AI pilots and gunners are blinded the same way.
+- Radio: in Free Hunt you only hear calls from nearby (alerts and maydays from further off);
+  calls about your task and in DOGFIGHT still carry far.
+- Zooming the sight now brings marker distances in fully, and the red edge arrow only shows for a
+  plane that would get a box.
 
 ## beta-2026.12.09-62 (9 December 2026)
 
