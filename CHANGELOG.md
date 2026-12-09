@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.09-62 (9 December 2026)
+
 - New PROFILE entry on the main menu: your call sign, CAREER and LOGBOOK in one place. The call
   sign is now changed only there (no longer under OPTIONS > GAME).
 - Radio messages too long for the screen wrap onto a second line instead of running off the edge.
