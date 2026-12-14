@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.14-64 (14 December 2026)
+
 - Reworked cockpit windows and frames on the Spitfire (armoured arch frame with rivets and a
   mirror), Mustang, Thunderbolt, Hurricane, Meteor and B-25, made for the view from the seat.
 - RESET PROFILE now lives in PROFILE and resets everything: the saved world and its map, career,
