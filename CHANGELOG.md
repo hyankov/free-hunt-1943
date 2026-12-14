@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.14-65 (14 December 2026)
+
 - Simpler HUD: one plain red or green box per plane, nothing drawn inside it, and no padlock.
   The X/Y button (touch: BEHIND) is now LOOK BEHIND: hold it to look over your shoulder towards
   the nearest enemy (or the low wing's side when nothing is about).
