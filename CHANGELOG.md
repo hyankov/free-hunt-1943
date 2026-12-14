@@ -6,7 +6,15 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Reworked cockpit windows and frames on the Spitfire (armoured arch frame with rivets and a
+  mirror), Mustang, Thunderbolt, Hurricane, Meteor and B-25, made for the view from the seat.
+- RESET PROFILE now lives in PROFILE and resets everything: the saved world and its map, career,
+  logbook and achievements, and gives you a new random call sign. CAREER no longer has a reset.
+- Off-screen arrows now carry the full label of what they point at (type, distance, rank), with
+  the words beside the arrow.
+- The padlock (X) only locks on to enemies that have a red box. The marker options now read OFF,
+  ALL and WITHIN VIEW (your settings are kept).
+- Damaged and falling planes trail thick, billowing black smoke.
 
 ## beta-2026.12.09-63 (9 December 2026)
 
