@@ -6,7 +6,39 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Simpler HUD: one plain red or green box per plane, nothing drawn inside it, and no padlock.
+  The X/Y button (touch: BEHIND) is now LOOK BEHIND: hold it to look over your shoulder towards
+  the nearest enemy (or the low wing's side when nothing is about).
+- Foe and friend markers now default to WITHIN VIEW and fade in and out. Your old settings are
+  moved over once.
+- The lead pipper allows for a turning target. In the chase and clear views the sight is white
+  and turns yellow, orange and red as the guns heat up, and its ticks work as a level.
+- A critical hit shows a short word by the target's box (ENGINE, PILOT, WING, TAIL, ON FIRE,
+  TAKING WATER...). The hit ticks and the note under the sight are gone.
+- Planes hide in and behind clouds, big explosions block your view, and a plane in the sun is
+  lost in its glare.
+- The fighter cockpits have the radar as a panel instrument (it glows softly at night). Rockets
+  are silver with red tips. The Spitfire's windscreen frame is about half as thick.
+- The view shakes from hits, guns and rolling over rough ground. Rain covers the whole canopy
+  when you are slow, and flying through a splash wets the glass.
+- Tasks must be accepted: press the bail button (touch: TAP BAIL) within 10 seconds, or the
+  offer goes away.
+- Coming down in open sea under your chute, you drown unless land or one of our ships is close.
+- Any plane that loses all its engines glides down and lands, on its own runway or on its belly.
+  Dead engines are silent.
+- Hits can stop a convoy vehicle, a train's engine or a ship without destroying it.
+- Ships: hits on the hull flood and sink her, the bridge jams the helm, funnels slow her, and the
+  damage shows. Sinking ships go all the way down, sometimes break in two, and their hulls are
+  complete below the waterline. AA guns on ships and flak wagons can be knocked out on their own.
+- Every blast digs a crater and scorches the ground, crashed planes and wrecks too.
+- Trains whistle coming into and leaving a halt, and when hit.
+- Enemy airfields scramble their fighters and sound the siren when attacked or when they spot you.
+  Surprise kills no longer call for help.
+- The DOGFIGHT scoreboard shows rank insignia and your call sign in gold.
+- Simpler VIDEO page (view distance, terrain detail, FOV, FPS), with new defaults of 90% terrain
+  and 3.5 km view distance.
+- Fixes: a gap under plane tails, cloud puffs spinning when you fly close past them, and no flak
+  cue for your own guns.
 
 ## beta-2026.12.14-64 (14 December 2026)
 
