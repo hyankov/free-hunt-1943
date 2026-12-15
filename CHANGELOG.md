@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.15-67 (15 December 2026)
+
 - Muzzle fire everywhere: you can see the flames at your own guns from the cockpit, rockets burn
   bare for their first 45 m, and guns on the ground and on ships flash as they fire.
 - The task's ace is marked only when its red box would show (WITHIN VIEW), and its label shows a
