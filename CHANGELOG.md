@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.15-71 (15 December 2026)
+
 - R36S: the new ground is switched off for now (red patches, low frame rate); back to the previous
   ground until fixed.
 
