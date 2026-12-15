@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.15-66 (15 December 2026)
+
 - New world generator (your saved world is replaced by a new one on the first start): mountain
   ranges stand between the rivers with foothills and flood plains, snow lies on the high ranges,
   deserts sit in the lowlands, and regions are about 1.5 times wider.
