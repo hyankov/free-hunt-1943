@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.15-69 (15 December 2026)
+
 - The cyan AIRFIELD / CARRIER marker no longer covers the field: it goes away while the field is in
   plain sight within about 3 km, and comes back if you fly off, look away or lose it in fog or behind a hill.
 - Landing safely under your parachute now shows a green word (SURVIVED, SWAM ASHORE, RESCUED) as the
