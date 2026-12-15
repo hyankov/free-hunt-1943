@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.15-73 (15 December 2026)
+
 - New VIDEO option DETAILED GROUND: the new unique ground, now light enough for the R36S. Off by
   default on the R36S, on for Android.
 - R36S: the detailed ground is prepared without the extra GPU work that slowed release -70.
