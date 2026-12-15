@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.15-68 (15 December 2026)
+
 - Fixed holes and coarse, sharp patches of sea in the ground close by: the nearest ground and any
   gaps are now built first.
 - Respawning: the world fades out under the red word, your new field is fully built while the
