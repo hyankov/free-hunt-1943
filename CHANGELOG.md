@@ -6,7 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Fixed holes and coarse, sharp patches of sea in the ground close by: the nearest ground and any
+  gaps are now built first.
+- Respawning: the world fades out under the red word, your new field is fully built while the
+  screen stays dark, then the world fades back in. No more holes or rough ground at the new field.
 
 ## beta-2026.12.15-67 (15 December 2026)
 
