@@ -6,7 +6,19 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- New world generator (your saved world is replaced by a new one on the first start): mountain
+  ranges stand between the rivers with foothills and flood plains, snow lies on the high ranges,
+  deserts sit in the lowlands, and regions are about 1.5 times wider.
+- The radar shows only what flies and big ships: planes in the air, parachutes, destroyers and
+  carriers, in red and green only.
+- No corner radar in the cockpit view (the panel radar stays).
+- In the cockpit the gun heat shows as the reticle's colour, orange to red and pulsing while the
+  guns are locked. The heat bar and the GUNS OVERHEATED label are gone.
+- Firing with no rockets left gives a click and a buzz.
+- Ship damage shows as torn hull breaches and burn marks.
+- Our own searchlights no longer hunt you down and lock onto you.
+- DOGFIGHT: the result plaque and scoreboard come 4.5 seconds after the round is decided.
+- Plane guns show a flickering muzzle flame as they fire, yours and the enemy's.
 
 ## beta-2026.12.14-65 (14 December 2026)
 
