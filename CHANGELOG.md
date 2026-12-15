@@ -6,7 +6,7 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- R36S: fixed bright red patches on farmland.
 
 ## beta-2026.12.15-71 (15 December 2026)
 
