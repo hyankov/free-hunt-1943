@@ -6,7 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- The ground is all new: no more repeating texture. Every patch of land has its own colour, bumps,
+  light and shadow, so mountains, gorges and mesas look much sharper.
+- Farm country is a patchwork of fields with hedgerows and oaks along their edges.
+- On Android the ground is drawn in finer detail still.
 
 ## beta-2026.12.15-69 (15 December 2026)
 
