@@ -6,7 +6,15 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Muzzle fire everywhere: you can see the flames at your own guns from the cockpit, rockets burn
+  bare for their first 45 m, and guns on the ground and on ships flash as they fire.
+- The task's ace is marked only when its red box would show (WITHIN VIEW), and its label shows a
+  star and the pilot's name, with the model and distance on a second row.
+- Landing safely under your chute (or swimming ashore) in enemy land now means CAPTURED, then a
+  new plane at our field. The logbook counts your captures.
+- ABOUT: UPDATE starts the download straight away, with no confirmation step.
+- BUSH PILOT: the takeoff must be from the same spot in the same plane, away from any airfield
+  and its ground crew.
 
 ## beta-2026.12.15-66 (15 December 2026)
 
