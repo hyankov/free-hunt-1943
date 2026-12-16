@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.16-77 (16 December 2026)
+
 - New VIDEO > VEGETATION setting: how far away trees are drawn, from 1.2 km up to 5 km. The default
   is 1.2 km on the R36S and 3 km on Android.
 - A safe chute landing in enemy land now reads CAPTURED / BEHIND ENEMY LINES.
