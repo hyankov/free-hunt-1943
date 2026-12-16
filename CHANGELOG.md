@@ -6,7 +6,14 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Updating runs to the end by itself: once you press UPDATE there are no Install/Restart prompts
+  and no going back. The game saves and restarts on its own.
+- Knocking out the control tower at a main base now stops its air raid siren.
+- When you are blinded by the sun or a searchlight, the cockpit radar washes out with the rest of
+  the cockpit.
+- No penalty when the blast of your own crash kills a man in his parachute.
+- No STALL warning after you bail out.
+- Fixed the cockpit radar flickering when you look around.
 
 ## beta-2026.12.16-74 (16 December 2026)
 
