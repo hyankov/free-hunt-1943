@@ -6,7 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- R36S: D-pad left/right now LOOK LEFT/RIGHT while held, snapping back when you let go. Brakes are
+  L2+R2 together. This update resets any custom button bindings to the new defaults.
+- A stopped propeller now rocks back and forth as the airflow and your rolls push it, and more in
+  a storm, instead of standing dead still.
 
 ## beta-2026.12.16-77 (16 December 2026)
 
