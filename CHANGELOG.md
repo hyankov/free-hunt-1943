@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.16-74 (16 December 2026)
+
 - In a fighter's cockpit the big map is now a paper sheet on your lap: hold the map button and the
   view swings down onto it.
 - Cockpit panel radar: bigger red and green dots, and no radio icons on it.
