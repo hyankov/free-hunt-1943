@@ -8,6 +8,9 @@ name: release
 # CHANGELOG.md: every release needs bullet points under "## Next release" first. They become the
 # release notes, and after publishing that heading is renamed to the new tag and a fresh empty
 # "## Next release" is put on top (committed to main as hyankov).
+# Email on every release (Hristo 2026-12-16): the last step comments on the released commit and
+# @mentions the owner, so GitHub emails him (no SMTP, no secrets, no issue in the players' tracker).
+# A dry run posts a "DRY RUN" comment the same way, to check the email arrives.
 on:
   workflow_dispatch:
     inputs:
@@ -198,3 +201,30 @@ jobs:
             echo "deleting old release $t"
             gh release delete "$t" --yes --cleanup-tag
           done
+      - name: Email the owner (an @mention in a commit comment)
+        continue-on-error: true
+        env:
+          TAG: ${{ steps.name.outputs.tag }}
+        run: |
+          {
+            echo "@hyankov **Free Hunt 1943 $TAG is out.**"
+            echo
+            echo "https://github.com/$GH_REPO/releases/tag/$TAG"
+            echo
+            cat notes.md
+          } > mail.md
+          gh api "repos/$GH_REPO/commits/${{ github.sha }}/comments" -F body=@mail.md --jq .html_url
+
+  notify-dry-run:
+    needs: [version, portmaster, android]
+    if: ${{ inputs.dry_run }}
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Email the owner (test of the release email)
+        run: |
+          printf '@hyankov DRY RUN of the release workflow (beta-%s, source %s): the builds passed, nothing was published. This is how each real release will email you.\n' \
+            "${{ needs.version.outputs.v }}" "${{ inputs.ref }}" > mail.md
+          gh api "repos/$GH_REPO/commits/${{ github.sha }}/comments" -F body=@mail.md --jq .html_url
