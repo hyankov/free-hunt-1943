@@ -6,7 +6,12 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Taxiways now look like the runway, so they are easy to see.
+- Grass field strips are dirt, and the wheels shake hard on dirt and hardly at all on asphalt.
+- Better view over the nose from the cockpit: the nose sits lower under the sight line, and the
+  pilot cranes up over it when the target you are aiming at drops just under it.
+- Off-screen arrows all look the same, sit at the screen border and show at most 3 at a time
+  (task first, then enemies, flak, home).
 
 ## beta-2026.12.16-75 (16 December 2026)
 
