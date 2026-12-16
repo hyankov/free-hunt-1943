@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.16-80 (16 December 2026)
+
 - New world generator (your saved world is replaced by a new one on the first start): mesas,
   buttes and rock arches stay clear of canyons, water and shores, and stand firmly on the ground.
 - Random encounters in Free Hunt: every so often you run into something already under way ahead
