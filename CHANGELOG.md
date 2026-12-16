@@ -6,7 +6,13 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- In a fighter's cockpit the big map is now a paper sheet on your lap: hold the map button and the
+  view swings down onto it.
+- Cockpit panel radar: bigger red and green dots, and no radio icons on it.
+- Fixed a radio icon sometimes showing on the radar with no dot beside it.
+- Critical-hit words now appear on the side of the box opposite its label.
+- DOGFIGHT: named pilots and carriers get two-row labels (name, then model and distance). Call
+  signs show only on a box of one; a group box reads like any group (SPITFIRE X2, FIGHTERS).
 
 ## beta-2026.12.15-73 (15 December 2026)
 
