@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.16-75 (16 December 2026)
+
 - Updating runs to the end by itself: once you press UPDATE there are no Install/Restart prompts
   and no going back. The game saves and restarts on its own.
 - Knocking out the control tower at a main base now stops its air raid siren.
