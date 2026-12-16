@@ -6,7 +6,14 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- New world generator (your saved world is replaced by a new one on the first start): mesas,
+  buttes and rock arches stay clear of canyons, water and shores, and stand firmly on the ground.
+- Random encounters in Free Hunt: every so often you run into something already under way ahead
+  of you, such as a bomber raid with a horde of fighters coming up to meet it (either side), or a
+  big furball. They are not tasks; join in or fly on.
+- Tank battles: tanks fire at the other side's convoys, guns and trains, and opposing tank columns
+  leave the road to fight it out in the open. New task SUPPORT OUR ARMOUR.
+- TASK LOST now shows under the big word before you respawn, not after.
 
 ## beta-2026.12.16-78 (16 December 2026)
 
