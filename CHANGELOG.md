@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.16-76 (16 December 2026)
+
 - Taxiways now look like the runway, so they are easy to see.
 - Grass field strips are dirt, and the wheels shake hard on dirt and hardly at all on asphalt.
 - Better view over the nose from the cockpit: the nose sits lower under the sight line, and the
