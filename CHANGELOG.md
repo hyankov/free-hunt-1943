@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.22-82 (22 December 2026)
+
 - TUTORIAL reworked: the tower coaches you over the radio, new steps for the views, the map and
   the sight zoom, marker balloons on the map, rockets only from their lesson, approach speed and
   glide rings for the landing, a short take-off, a storm that builds up gradually, and an area
