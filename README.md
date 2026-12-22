@@ -68,23 +68,24 @@ Download the APK on the phone, open it and allow installs from that source when 
 
 ## Updating
 
-The game updates itself. When the device is on Wi-Fi, it quietly asks GitHub whether a newer
-version is out. If one is, the main menu says **NEW VERSION ... IS OUT** under the title and an
-**UPDATE** item appears above EXIT. Pick it and say YES: the game downloads the new version and
-installs it. Your settings, logbook and world are kept.
+The game updates itself. When the device is on Wi-Fi, it quietly asks GitHub at start whether a
+newer version is out. If one is, the main menu says **NEW VERSION ... IS OUT - GET IT IN ABOUT**
+under the title. Open **ABOUT** and pick **UPDATE**: the game downloads the new version, installs
+it and starts again by itself. Your settings, logbook and world are kept. You can also pick
+**CHECK FOR UPDATES** in ABOUT at any time.
 
 - **R36S:** the download and install happen inside the game (it shows the megabytes as they come
-  in; don't turn the device off while it says INSTALLING). Then the game starts again by itself
-  as the new version.
-- **Android:** the game downloads the new APK, then Android asks you to install it. The first
-  time, Android may ask you to allow the game to install apps: allow it, then go back and confirm.
+  in; don't turn the device off while it says INSTALLING).
+- **Android:** the first time, Android may ask you to allow the game to install apps: allow it,
+  then go back and confirm. Later updates install without asking.
 
 If an update fails, check the Wi-Fi and that the date and time on the device are right, then pick
 UPDATE again.
 
 The game only ever uses the network for this check and the download, only on a connected Wi-Fi,
-and sends nothing about you, your device or your play. Don't want it? Turn off
-**OPTIONS > GAME > CHECK FOR UPDATES**: then the game never goes online.
+and sends nothing about you, your device or your play. Don't want the check at start? Turn off
+**OPTIONS > GAME > UPDATES AT START**: then the game only goes online when you pick CHECK FOR
+UPDATES or UPDATE in ABOUT.
 
 Coming from a version older than beta-2026.11.24-41? That one needs a manual update: install it
 as in Install above (R36S: copy `freehunt1943.zip` into `ports/PortMaster/autoinstall/` again;
@@ -94,38 +95,51 @@ Android: install the new APK over the old one). Every update after it comes in b
 
 ### R36S / gamepad
 
-![R36S controls: left stick flies, right stick looks around, D-pad up/down throttle, D-pad left/right air brake, R1 cannons, L1 rocket, L2/R2 rudder, A big map, B sight zoom (tap) or panel zoom (hold), X padlock, Y camera, R3 hold to bail out, Start menu](docs/controls-r36s.svg)
+![R36S controls: left stick flies (pitch and roll), right stick looks around, D-pad up/down throttle, D-pad left/right look left/right, R1 cannons, L1 rocket, L2/R2 rudder (both together brake), A big map, B sight zoom (tap) or panel zoom (hold), X look behind, Y camera, R3 hold to bail out or press to take up a task, Start menu](docs/controls-r36s.svg)
 
 <details>
 <summary>Controls as text</summary>
 
 | Button | Action |
 |---|---|
-| Left stick | Fly: pitch and turn (the plane banks for you) |
-| Right stick | Look around (springs back when you let go) |
+| Left stick | Fly: pitch and roll. Let go and the wings level by themselves |
+| Right stick | Look around (the view springs back when you let go) |
 | D-pad up / down | Throttle up / down (hold) |
-| D-pad left / right | Air brake (hold); on the runway it works the wheel brakes |
+| D-pad left / right | Look left / right (hold) |
 | R1 (hold) | Cannons (they overheat) |
-| L1 | Rocket |
-| L2 / R2 | Rudder left / right; hold both together for the air brake |
-| A (hold) | Big map |
+| L1 | Rocket (a bomb in the B-25) |
+| L2 / R2 | Rudder left / right. Hold both together: air brake in the air, wheel brakes on the ground |
+| A (hold) | Big map. While you hold it, the left stick or D-pad moves it and the right stick, L1 or R1 zooms. In a fighter's cockpit it is the map on your lap |
 | B | Tap: gunsight zoom in / out. Hold: zoom in on the instrument panel |
-| X (hold) | Padlock: keep the view on the nearest enemy |
-| Y | Change camera: cockpit, clear view, chase |
-| R3 (press the right stick in, hold 1 s) | Bail out (in an emergency, a press is enough). Stopped at one of your airfields: open the hangar to change plane |
+| X (hold) | Look behind, over the shoulder on the side of the nearest enemy |
+| Y | Change camera: cockpit, clear view, chase. In the B-25, hold it to move to the next crew seat |
+| R3 (press the right stick in) | Hold 1 s: bail out (in an emergency a press is enough). Press when a task is offered: take it up. Stopped at one of your airfields: open the hangar to change plane |
+| A or B (after bailing out) | Open the parachute |
 | Start | Menu / pause |
 | Select + Start | Quit |
 
 </details>
 
-All buttons can be remapped in **OPTIONS > CONTROLS > BUTTONS**.
+All buttons can be remapped in **OPTIONS > CONTROLS > BUTTONS**; stick dead zones and SWAP
+STICKS are in **OPTIONS > CONTROLS > STICKS**.
 
 ### Android
 
-On-screen stick bottom left, throttle lever bottom right with BRAKE, VIEW, CENTER and
-LOCK beside it, FIRE and ROCKET next to those, pause top right. Turn the phone to look
-around (gyro); CENTER sets "straight ahead". With **SWAP STICKS** the gyro flies the
-plane instead. A connected gamepad works too and hides the touch controls.
+- **Fly:** put your left thumb anywhere on the left part of the screen: that is the stick.
+- **Throttle:** the lever bottom right (THR).
+- **Buttons** in a column beside the lever, from the bottom: **BRAKE** (hold), **VIEW** (change
+  camera), **CENTER**, **BEHIND** (hold: look behind) and, in the air, **BAIL** (hold to bail
+  out; tap it to take up an offered task). **FIRE** (hold) and **ROCKET** are to their left.
+- **Look around:** turn the phone (gyro) or drag on the right part of the screen. CENTER makes
+  the way you hold the phone now "straight ahead". With **SWAP STICKS** the gyro flies the plane
+  instead (OPTIONS > CONTROLS > STICKS); the gyro and its sensitivity are in
+  OPTIONS > CONTROLS > FLYING.
+- **Big map:** touch and hold the radar (in the cockpit, the radar on the instrument panel).
+  On the MAP screen, drag to move and pinch to zoom.
+- **Parachute:** after bailing out, tap CHUTE (where FIRE was).
+- **Pause:** the button top right.
+
+A connected gamepad works too (same buttons as above) and hides the touch controls.
 
 ## Report a bug or share an idea
 

@@ -35,11 +35,11 @@
 <polyline points="593.0,130 390,95 384,95" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="593.0" cy="130" r="3.5" fill="#f2d27a"/>
 <text x="378" y="91" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">L2</text>
-<text x="378" y="114" text-anchor="end" font-size="16" fill="#b9c3d6">Rudder left</text>
+<text x="378" y="114" text-anchor="end" font-size="16" fill="#b9c3d6">Rudder left · with R2: brakes</text>
 <polyline points="460,144 390,172 384,172" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="460" cy="144" r="3.5" fill="#f2d27a"/>
 <text x="378" y="168" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">L1</text>
-<text x="378" y="191" text-anchor="end" font-size="16" fill="#b9c3d6">Fire rocket</text>
+<text x="378" y="191" text-anchor="end" font-size="16" fill="#b9c3d6">Rocket (bomb in the B-25)</text>
 <polyline points="509,501 390,320 384,320" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="509" cy="501" r="3.5" fill="#f2d27a"/>
 <text x="378" y="316" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">D-pad up / down</text>
@@ -47,7 +47,7 @@
 <polyline points="475,535 390,420 384,420" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="475" cy="535" r="3.5" fill="#f2d27a"/>
 <text x="378" y="416" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">D-pad left / right</text>
-<text x="378" y="439" text-anchor="end" font-size="16" fill="#b9c3d6">Air brake (hold)</text>
+<text x="378" y="439" text-anchor="end" font-size="16" fill="#b9c3d6">Look left / right (hold)</text>
 <polyline points="585.0,628 390,640 384,640" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="585.0" cy="628" r="3.5" fill="#f2d27a"/>
 <text x="378" y="636" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">Select + Start</text>
@@ -55,11 +55,11 @@
 <polyline points="483,698 390,720 384,720" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="483" cy="698" r="3.5" fill="#f2d27a"/>
 <text x="378" y="716" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">Left stick</text>
-<text x="378" y="739" text-anchor="end" font-size="16" fill="#b9c3d6">Fly: pitch and turn</text>
+<text x="378" y="739" text-anchor="end" font-size="16" fill="#b9c3d6">Fly: pitch and roll</text>
 <polyline points="687.0,130 890,95 896,95" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="687.0" cy="130" r="3.5" fill="#f2d27a"/>
 <text x="902" y="91" text-anchor="start" font-size="19" font-weight="bold" fill="#ffffff">R2</text>
-<text x="902" y="114" text-anchor="start" font-size="16" fill="#b9c3d6">Rudder right</text>
+<text x="902" y="114" text-anchor="start" font-size="16" fill="#b9c3d6">Rudder right · with L2: brakes</text>
 <polyline points="820,144 890,172 896,172" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="820" cy="144" r="3.5" fill="#f2d27a"/>
 <text x="902" y="168" text-anchor="start" font-size="19" font-weight="bold" fill="#ffffff">R1 (hold)</text>
@@ -68,7 +68,7 @@
 <circle cx="814" cy="535" r="3.5" fill="#f2d27a"/>
 <polyline points="884,276 876,276 876,454 884,454" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="904" cy="290" r="15" fill="#141924" stroke="#7d8aa6" stroke-width="2"/><text x="904" y="296" text-anchor="middle" font-size="16" font-weight="bold" fill="#5aa0ff">X</text>
-<text x="930" y="296" font-size="17" fill="#e8ecf4">(hold) Padlock the nearest enemy</text>
+<text x="930" y="296" font-size="17" fill="#e8ecf4">(hold) Look behind</text>
 <circle cx="904" cy="340" r="15" fill="#141924" stroke="#7d8aa6" stroke-width="2"/><text x="904" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#69d36b">Y</text>
 <text x="930" y="346" font-size="17" fill="#e8ecf4">Change camera</text>
 <circle cx="904" cy="390" r="15" fill="#141924" stroke="#7d8aa6" stroke-width="2"/><text x="904" y="396" text-anchor="middle" font-size="16" font-weight="bold" fill="#ff6b6b">A</text>
@@ -85,7 +85,7 @@
 <text x="902" y="684" text-anchor="start" font-size="16" fill="#b9c3d6">Look around</text>
 <polyline points="782,735 890,750 896,750" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="782" cy="735" r="3.5" fill="#f2d27a"/>
-<text x="902" y="746" text-anchor="start" font-size="19" font-weight="bold" fill="#ffffff">R3: press in, hold 1 s</text>
-<text x="902" y="769" text-anchor="start" font-size="16" fill="#b9c3d6">Bail out</text>
+<text x="902" y="746" text-anchor="start" font-size="19" font-weight="bold" fill="#ffffff">R3 (press the right stick in)</text>
+<text x="902" y="769" text-anchor="start" font-size="16" fill="#b9c3d6">Hold 1 s: bail out · Press: take up a task</text>
 <text x="640" y="858" text-anchor="middle" font-size="15" fill="#8794ad">All buttons can be remapped in OPTIONS › CONTROLS › BUTTONS</text>
 </svg>
