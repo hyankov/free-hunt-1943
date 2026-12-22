@@ -6,7 +6,12 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- The loading screen now says what the game is doing at that moment (BUILDING TERRAIN ... and so
+  on) instead of a progress bar that couldn't really tell how far along it was.
+- TUTORIAL: lining up for take-off is now a wide gold frame laid on the runway: stop anywhere in it,
+  roughly along the runway, and it counts.
+- Distances on markers (boxes, off-screen arrows, the task's mark, rocket crates and the tutorial's
+  gold marks) are now measured from your plane, not from the chase camera behind it.
 
 ## beta-2026.12.22-83 (22 December 2026)
 
