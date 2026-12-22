@@ -6,7 +6,17 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Main menu: MAP now sits under START - FREE HUNT, next to CONTINUE and NEW WORLD (dim until you
+  have a saved world).
+- TUTORIAL: the first lesson starts clear of the hangar with the first taxi marker straight ahead,
+  and asks you to switch to the chase view and look round first. The tower gives one instruction
+  per radio call, and tells you over the radio that rockets come in their own lesson.
+- TUTORIAL: the marker balloons are winched up ahead of you and back down once passed, never
+  vanishing or hiding where you can fly into them, on a new course up the river gorge and round
+  the mountain.
+- TUTORIAL: the storm you meet out at sea clears once you are back over the island, and stays away.
+- A lightning strike now puts out every light of your plane: the instrument lighting, the gunsight
+  lamp and the navigation lights on the wings.
 
 ## beta-2026.12.22-82 (22 December 2026)
 
