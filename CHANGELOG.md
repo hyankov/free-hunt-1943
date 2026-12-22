@@ -6,7 +6,33 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- New world generator (your saved world is replaced by a new one on the first start): great
+  lowland rivers with wide flood plains, crossed by steel truss bridges on stone piers (they can be
+  dropped, and anything on them falls in the river), and no more towns in canyons.
+- TUTORIAL, from the main menu: eight lessons on a hand-built island that teach your own controls,
+  from taxiing and take-off through flying, speed control, gunnery on barrage balloons, rockets,
+  landing and rearming, to a last lesson with a surprise in it.
+- Fog of war: each side knows only what its radar, its eyes and its radio picture show, for you
+  and the AI alike. The big map fogs everything outside our cover, with lost contacts as ghosts.
+  Radar stations are neutral landmarks.
+- Destruction now stays in your saved world: buildings, wiped-out places, bridges, dams, guns,
+  dumps and airfield buildings stay down. A place with every building down has its name struck
+  through on the map.
+- Wingman: now and then one of our fighters flies on your wing and covers your six, sometimes
+  taking off right behind you from the field. Every plane now flies in formation and steers clear of
+  others.
+- DOGFIGHT: bigger islands, home fields on random bearings, and the enemy's field hidden on the
+  map until you find it. ATOLL is now an archipelago with empty islands to keep you guessing. The
+  map opens closer in, and the round starts with most planes already up.
+- Big guns on destroyers, tanks and the coast throw white smoke. Destroyers have four 5-inch mounts
+  that train and elevate, and both destroyers and carriers have much more detail.
+- Our fields scramble their fighters when strafed, and enemy raids sometimes go for our airfields.
+- The big map groups things close together into one icon with a count.
+- Menus: every choice that does something is now a button.
+- Fixes and tweaks: an offered task you have not taken up is withdrawn when you go down; only your
+  own hits clang; after a crash the camera pulls out of the blast; no radio once you are out of
+  the plane; an enemy ship can fish you out of the sea (captured); enemy pilots who bail out fly on
+  a moment first.
 
 ## beta-2026.12.16-80 (16 December 2026)
 
