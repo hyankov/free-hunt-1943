@@ -6,7 +6,20 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- TUTORIAL reworked: the tower coaches you over the radio, new steps for the views, the map and
+  the sight zoom, marker balloons on the map, rockets only from their lesson, approach speed and
+  glide rings for the landing, a short take-off, a storm that builds up gradually, and an area
+  limit. Flying into a balloon hurts and bursts it, and shooting your own side fails the lesson. The
+  tutorial always gives you a Spitfire, and at the end offers START OVER or MAIN MENU.
+- A lightning strike now kills your electrics: no radar and no radio in or out, so the fog of war is
+  down to your own eyes, for our own planes, ships and vehicles too.
+- Fog of war on the map: no more black border, just a darker veil fading out towards our cover.
+- With the engine off, one tap of throttle up always gives idle (3%), so you can pivot on the spot.
+- DOGFIGHT setup page: it fades while you turn the plane, and its rows sit clear under the
+  fighter's card.
+- Loading screen: no fake progress bar, just LOADING with stepping dots and the current stage.
+- LUMBERJACK counts only trees you bring down yourself, and an achievement that was taken away no
+  longer comes straight back. In DOGFIGHT, killing a man in his chute is fair game.
 
 ## beta-2026.12.22-81 (22 December 2026)
 
