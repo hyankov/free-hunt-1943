@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.22-85 (22 December 2026)
+
 - The moon no longer pops in and out of view at night. Clouds used to switch on and off in a single
   frame as the weather changed, and at night a dark cloud is nearly invisible, so the moon behind it
   seemed to pop out of nowhere. Clouds now fade in and out, and inside a cloud the moon dims only as
