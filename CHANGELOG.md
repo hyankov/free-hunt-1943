@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.22-84 (22 December 2026)
+
 - The loading screen now says what the game is doing at that moment (BUILDING TERRAIN ... and so
   on) instead of a progress bar that couldn't really tell how far along it was.
 - TUTORIAL: lining up for take-off is now a wide gold frame laid on the runway: stop anywhere in it,
