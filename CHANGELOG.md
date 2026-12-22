@@ -6,7 +6,27 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- The moon no longer pops in and out of view at night. Clouds used to switch on and off in a single
+  frame as the weather changed, and at night a dark cloud is nearly invisible, so the moon behind it
+  seemed to pop out of nowhere. Clouds now fade in and out, and inside a cloud the moon dims only as
+  much as the sky round it whitens.
+- Clouds and sky: fair-weather cumulus all the way to the horizon, different kinds of cloud (flat
+  decks in still air, towering dark clouds with sunlit tops), high cirrus and altocumulus lit gold
+  and pink at sunset, clouds lit by the moon at night, and now and then a shooting star.
+- A pilot killed in his seat now slumps onto the stick: his plane dives or zooms up into a stall.
+  Planes keep their side's red or green until they hit the ground; they only go pale once the pilot
+  has bailed out.
+- Hitting anything of our own side gets you yelled at on the radio.
+- With the electrics dead after a lightning strike, the stall horn, warning beeps, low fuel chime,
+  lock tone and other cockpit sounds go silent too.
+- With FOE/FRIEND MARKERS OFF, the gold task marks round those boxes and their gold off-screen arrows
+  go too. Gold marks are hidden by the cockpit like the red and green boxes.
+- DOGFIGHT: no penalty for any parachute kill; 2 v 2 is two pairs (you and a wingman against an ace
+  and his wingman).
+- Ships only throw a bow wave and wake while under way.
+- TUTORIAL: the targets are boxed in red like real enemies; run out of rockets in the rocket lesson
+  and you fly back to rearm, then carry on; shot balloons burn up in the air instead of falling on
+  the ships; a crash or death under the chute in the last lesson restarts that lesson.
 
 ## beta-2026.12.22-84 (22 December 2026)
 
