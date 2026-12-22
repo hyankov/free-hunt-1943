@@ -43,7 +43,7 @@
 <polyline points="509,501 390,320 384,320" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="509" cy="501" r="3.5" fill="#f2d27a"/>
 <text x="378" y="316" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">D-pad up / down</text>
-<text x="378" y="339" text-anchor="end" font-size="16" fill="#b9c3d6">Throttle (hold)</text>
+<text x="378" y="339" text-anchor="end" font-size="16" fill="#b9c3d6">Throttle up / down</text>
 <polyline points="475,535 390,420 384,420" fill="none" stroke="#f2d27a" stroke-width="1.6" opacity="0.85"/>
 <circle cx="475" cy="535" r="3.5" fill="#f2d27a"/>
 <text x="378" y="416" text-anchor="end" font-size="19" font-weight="bold" fill="#ffffff">D-pad left / right</text>

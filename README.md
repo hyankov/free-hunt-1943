@@ -104,7 +104,7 @@ Android: install the new APK over the old one). Every update after it comes in b
 |---|---|
 | Left stick | Fly: pitch and roll. Let go and the wings level by themselves |
 | Right stick | Look around (the view springs back when you let go) |
-| D-pad up / down | Throttle up / down (hold) |
+| D-pad up / down | Throttle up / down (it keeps moving while you press) |
 | D-pad left / right | Look left / right (hold) |
 | R1 (hold) | Cannons (they overheat) |
 | L1 | Rocket (a bomb in the B-25) |
