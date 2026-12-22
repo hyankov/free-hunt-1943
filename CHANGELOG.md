@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.22-81 (22 December 2026)
+
 - New world generator (your saved world is replaced by a new one on the first start): great
   lowland rivers with wide flood plains, crossed by steel truss bridges on stone piers (they can be
   dropped, and anything on them falls in the river), and no more towns in canyons.
