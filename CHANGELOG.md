@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.22-83 (22 December 2026)
+
 - Main menu: MAP now sits under START - FREE HUNT, next to CONTINUE and NEW WORLD (dim until you
   have a saved world).
 - TUTORIAL: the first lesson starts clear of the hangar with the first taxi marker straight ahead,
