@@ -6,7 +6,15 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- TUTORIAL: balloons in the air now show on the radar, the course's marker balloons in green and
+  the barrage balloons you shoot at in red.
+- TUTORIAL, last lesson: the storm hits you with one lightning bolt as planned, then behaves like an
+  ordinary thunderstorm instead of striking you again and again.
+- TUTORIAL: when a lesson starts again (after a crash, landing under the chute or RESTART LESSON),
+  the sky is reset to clear while the big word is still on screen, so you don't fly back in under a
+  storm that is still clearing.
+- DOGFIGHT 10 v 10 runs much smoother, above all with the map open or held on your lap in the
+  cockpit.
 
 ## beta-2026.12.22-85 (22 December 2026)
 
