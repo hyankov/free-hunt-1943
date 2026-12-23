@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.23-86 (23 December 2026)
+
 - TUTORIAL: balloons in the air now show on the radar, the course's marker balloons in green and
   the barrage balloons you shoot at in red.
 - TUTORIAL, last lesson: the storm hits you with one lightning bolt as planned, then behaves like an
