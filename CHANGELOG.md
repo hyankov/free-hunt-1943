@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.23-88 (23 December 2026)
+
 - AUTO AIM now works on anything with a red box: ground vehicles, trains, guns, dumps, parked
   planes, bunkers and ships too, not just planes. On a dive it leads a moving target and lets go
   in time for you to pull out.
