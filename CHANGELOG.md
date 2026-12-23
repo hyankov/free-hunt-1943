@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.23-87 (23 December 2026)
+
 - AUTO AIM (OPTIONS > GAME, off by default): once your nose is close to a target's lead, it helps
   hold your aim on it, using only the stick and rudder you have (it can't out-turn physics or
   damage), and lets go if the target shakes you off, goes down or you pull against it. While it is
