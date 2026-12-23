@@ -6,7 +6,16 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- AUTO AIM now works on anything with a red box: ground vehicles, trains, guns, dumps, parked
+  planes, bunkers and ships too, not just planes. On a dive it leads a moving target and lets go
+  in time for you to pull out.
+- AUTO AIM now also works in the TUTORIAL, on the balloons and the tanks.
+- LEAD MARKER BOX: a dotted line joins the aim box to its plane, and the critical-hit word stays
+  by the plane itself, not the aim box.
+- The weather no longer changes quickly in front of you when a DOGFIGHT round, a Free Hunt, the
+  TUTORIAL or a respawn starts. It is settled before you see it.
+- Your wingman forms up on you even while you circle, instead of trailing a few kilometres behind
+  or overshooting and flying off.
 
 ## beta-2026.12.23-87 (23 December 2026)
 
