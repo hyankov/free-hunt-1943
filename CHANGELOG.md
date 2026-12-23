@@ -6,7 +6,25 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- AUTO AIM (OPTIONS > GAME, off by default): once your nose is close to a target's lead, it helps
+  hold your aim on it, using only the stick and rudder you have (it can't out-turn physics or
+  damage), and lets go if the target shakes you off, goes down or you pull against it. While it is
+  on you earn no merit, promotions or shooting achievements, though you can still lose points. It
+  asks before turning on and is never active in the TUTORIAL.
+- LEAD MARKER (OPTIONS > GAME): RING (the default) or BOX, which moves the target's red box itself
+  to where you should shoot; its label stays under the plane.
+- The lead ring is now a plain red ring with a thin dark edge, easy to see against bright sky,
+  cloud and snow, and stays red when your nose is on it.
+- The cockpit's orange reticle is drawn over the red lead ring and boxes, as the sight glass is
+  nearer to you.
+- Chase view: the free look now turns all the way round, 360 degrees, in flight and under the
+  parachute. Cockpit and clear views keep the head's limit.
+- The radar is always on: the MINIMAP option is gone. With the electrics dead the corner radar goes
+  dark, its rings unlit grey, just like the one on the cockpit panel.
+- RADIO CALLS (OPTIONS > GAME) now has three choices: AUDIO + MSG, MESSAGE ONLY (the words without
+  the radio static) and OFF.
+- DOGFIGHT: the zoomed-out map no longer shades red and green zones of influence.
+- FOE / FRIEND MARKERS: a missing or broken setting falls back to WITHIN VIEW.
 
 ## beta-2026.12.23-86 (23 December 2026)
 
