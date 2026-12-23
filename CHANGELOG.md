@@ -6,7 +6,9 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- A plane waiting at the hold-short line no longer sits there for a minute and a half while you stand still on the apron after the tower cleared you. The tower now sends him first and clears you again once you get moving.
+- Rivers have cut their own beds: a steep earth bank runs down to the water, with a gravel line at the edge and deeper, darker water in the middle. Wide rivers no longer look like shallow flood water. Lakes keep their beaches.
+- Because the rivers changed the land, your saved Free Hunt world will be generated anew on first start.
 
 ## beta-2026.12.23-88 (23 December 2026)
 
