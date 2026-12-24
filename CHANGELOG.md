@@ -6,7 +6,48 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+New models
+
+- Every plane is rebuilt at its real size, from real measurements: a Bf 109 is small, a
+  Thunderbolt is big, a Ju 52 has its full 29 m of wing. Better markings, canopies and paint, and
+  some Bf 109s wear desert camouflage.
+- New ships, control towers, hangars, tents, AA guns, trucks, trains and flak wagons.
+- New bridges: stone arches, steel trusses and timber trestles. Railways have rails and sleepers.
+- Train stations have a platform, a canopy, a station house and a signal box.
+- Works have a trade: munitions, oil, gas or heavy industry, with storage tanks, gas holders,
+  silos and ammunition bunkers.
+- Towns have a town hall, a church or a mosque, gardens, trees, street lamps and a market square.
+- New pilots and parachutes. New craters, burn marks and bullet marks.
+- The PLANES screen has a new scene.
+
+Explosions and damage
+
+- One set of physics for every explosion. Anything that holds fuel or ammunition can catch fire and
+  blow up, and set off what stands next to it, so a hit on an oil works can take the whole yard.
+- A bomb going off now reaches planes further away. Keep your distance.
+- Hits follow the shape of the new models. A hit in the right place can stop a tank, a train or a
+  ship without destroying it.
+- Flying close to a big fireball no longer slows the game to a crawl.
+
+Planes and flying
+
+- Enemy and friendly planes now fly, stall, break, run dry and overheat by exactly the same rules
+  as yours. Climb rates follow the real planes.
+- Wingmen and formations keep their places better.
+
+Sky, sound and sight
+
+- You can climb out of a storm: thick cloud on the way up, then clear sun or stars above a solid
+  dark blanket of cloud. Nobody sees through it, and searchlights stop at it and light it up.
+- Sounds carry as far as they should and arrive at the speed of sound. An avalanche is no longer
+  heard from kilometres away.
+- Red boxes no longer show through smoke with FOE MARKERS on WITHIN VIEW.
+- DOGFIGHT no longer picks night, fog or bad weather by itself. It is still there if you choose it.
+
+Fixes
+
+- Saves survive the power being cut while the game writes them, and a failed update is undone.
+- Several crashes and slowdowns fixed.
 
 ## beta-2026.12.23-89 (23 December 2026)
 
