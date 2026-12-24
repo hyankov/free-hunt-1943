@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.24-92 (24 December 2026)
+
 Fixes
 
 - Pale sheets no longer cover mountains and slow the game down, and airfields no longer lose their
