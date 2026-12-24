@@ -6,7 +6,21 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+New land
+
+- **Your saved Free Hunt world starts over.** The land is made in a new way, so the old map, captures and
+  ruins no longer fit it. Your career, logbook and achievements stay.
+- Rivers are real rivers now: streams join into bigger ones and run down to a sea or a lake. They no longer
+  go round in rings, run uphill or stop at the edge of the snow or the desert.
+- Mountains, hills and valleys belong together: ridges stand between the rivers, and every gully runs
+  down to the water below it.
+- Green country, snow and desert are one land that changes its look, not separate lands side by side.
+- Coasts are more ragged, with more bays and headlands, and snow country has shores too.
+- River banks look smooth from high up instead of stepped.
+
+Fixes
+
+- A dam no longer moves when the land round it changes hands.
 
 ## beta-2026.12.24-93 (24 December 2026)
 
