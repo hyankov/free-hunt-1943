@@ -6,7 +6,14 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Fixes
+
+- Pale sheets no longer cover mountains and slow the game down, and airfields no longer lose their
+  tarmac. Both came with version 90.
+- LOOK BEHIND works again: it looks back only while you hold the button, over the side the enemy is on.
+- Friendly planes rolling on an airfield stop behind you instead of ramming you. If one still bumps
+  you, you are not blamed for it.
+- Streams in the desert canyons are smooth bands instead of jagged zigzags.
 
 ## beta-2026.12.24-91 (24 December 2026)
 
