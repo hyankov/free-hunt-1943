@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.24-93 (24 December 2026)
+
 Faster on the R36S
 
 - The game no longer draws what is off the screen: planes behind you, the far side of an airfield, the
