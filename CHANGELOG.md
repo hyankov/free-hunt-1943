@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.24-90 (24 December 2026)
+
 New models
 
 - Every plane is rebuilt at its real size, from real measurements: a Bf 109 is small, a
