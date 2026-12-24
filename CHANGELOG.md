@@ -6,7 +6,17 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Faster on the R36S
+
+- The game no longer draws what is off the screen: planes behind you, the far side of an airfield, the
+  end of a town past the edge of the picture. The new models had made this slow, most of all in the main menu.
+- Planes, buildings, ships and vehicles take much less work to draw. They look the same.
+- The big map's fog of war is drawn in a way that suits the R36S better.
+
+Fixes
+
+- The ground no longer keeps shifting in front of you when you fly in a canyon.
+- A dam's gates, power houses and lake towers can be hit. Rockets used to fly through them.
 
 ## beta-2026.12.24-92 (24 December 2026)
 
