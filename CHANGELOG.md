@@ -6,7 +6,15 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+New ground
+
+- The ground has a new look: turf, gravel, bushes, stones and cracked rock, sharp even from high up.
+  The camouflage-like blotches and the pattern that repeated in the distance are gone.
+- Mountains look like rock. The texture lies on the slopes instead of smearing down them, and
+  cliffs have ribs and gullies.
+- Valleys are darker and ridges are lighter, so hills stand out. The greens are calmer.
+- Android and the R36S now have the same ground. VIDEO > DETAILED GROUND only makes river banks and
+  field edges sharper.
 
 ## beta-2026.12.24-90 (24 December 2026)
 
