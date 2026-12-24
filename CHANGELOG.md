@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.24-94 (24 December 2026)
+
 New land
 
 - **Your saved Free Hunt world starts over.** The land is made in a new way, so the old map, captures and
