@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.24-91 (24 December 2026)
+
 New ground
 
 - The ground has a new look: turf, gravel, bushes, stones and cracked rock, sharp even from high up.
