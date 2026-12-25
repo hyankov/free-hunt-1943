@@ -6,7 +6,33 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Tutorial
+
+- The training island is redrawn on the game's own land: farmland round the airfield, a snow-topped range,
+  a long lake, a pass and a fjord, a river down to the bay, heath and sea cliffs.
+- The island has a port, Port Merrin, with a quay, a pier, cranes and one of our destroyers, and roads with
+  our convoys from the port through the villages to the airfield. They are ours: hitting them is friendly fire.
+- The course balloons are real WW2 barrage balloons, painted white and orange with a big black number, each
+  with its winch lorry that raises and lowers it.
+- The landing lesson has a single gold mark: the airfield pointer.
+- The course flies in fair weather with scattered clouds, never fog or rain, until the storm of the last lesson.
+- The lessons, the Tower and the FLYING page now name your controls as you have them set: your buttons,
+  swapped sticks, inverted pitch, auto level and the rest.
+
+World and combat
+
+- Wrecks are solid. Planes, vehicles, trains and ships go round what is left of others, and running into a
+  wreck hurts. A plane shot down on a runway blocks it until it is cleared.
+- A critical hit can knock out the radar of a plane or a ship. If it is yours, the radar goes dark until the
+  ground crew mends it.
+
+Map and HUD
+
+- The big map's fog of war now shows what you can see yourself. Outside it you see your radar's contacts
+  and what nearby friends report.
+- The map on your lap always zooms to what you can see; on an airfield it shows the field's plan.
+- The FPS counter sits in the top left corner beside the radar.
+- The aim lead ring is thinner, the same as the red box, with no dot in the middle.
 
 ## beta-2026.12.24-94 (24 December 2026)
 
