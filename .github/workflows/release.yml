@@ -11,6 +11,8 @@ name: release
 # Email on every release (Hristo 2026-12-16): the last step comments on the released commit and
 # @mentions the owner, so GitHub emails him (no SMTP, no secrets, no issue in the players' tracker).
 # A dry run posts a "DRY RUN" comment the same way, to check the email arrives.
+# Benchmark (Hristo 2026-12-25: "Publish, which should also publish the benchmark"): a real release
+# then starts benchmark.yml on the same source, so the benchmark kit is always the released build.
 on:
   workflow_dispatch:
     inputs:
@@ -28,6 +30,7 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: release
   cancel-in-progress: false
@@ -201,6 +204,9 @@ jobs:
             echo "deleting old release $t"
             gh release delete "$t" --yes --cleanup-tag
           done
+      - name: Start the benchmark kit on the same source
+        continue-on-error: true
+        run: gh workflow run benchmark.yml --repo "$GH_REPO" -f ref="${{ inputs.ref }}"
       - name: Email the owner (an @mention in a commit comment)
         continue-on-error: true
         env:
