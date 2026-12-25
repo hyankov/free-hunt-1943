@@ -6,7 +6,28 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Free Hunt
+
+- Army bases: army camps and ammunition depots now stand in Free Hunt on both sides, guarded by heavy and
+  light flak, with the owner's flag and tanks. When a base changes hands it gets the new side's flag and tanks.
+- New tasks: bomb one of their army bases, or save one of ours from enemy bombers. Silencing flak, the para drop
+  tasks, the front and passing bomber raids now take army bases in too.
+- Bombing runs (bridges, dams, factories, depots, army bases, coastal batteries, the carrier) are only offered
+  when you fly the bomber. Fighters still get convoys, trains, tanks, flak and the air and escort work.
+- Because the world generator changed, a saved world is replaced by a new one the first time you start.
+
+Tutorial
+
+- The training island is a military island: a naval base at the port, an army camp with barracks, huts and a
+  parade ground, an ammunition depot, and no towns or crop fields.
+- Achievements can be earned in the tutorial, by the same rules as anywhere else.
+- Failing the last lesson starts you again in the air, just before the weather turns, instead of on the runway.
+- Starting again in the air no longer plays the engine start sound when the engine is already running.
+
+Flying and HUD
+
+- The lead ring now has the same dotted line to its target plane as the lead box.
+- Holding B to look at the panel always comes in on the panel's centre, wherever you were looking.
 
 ## beta-2026.12.25-95 (25 December 2026)
 
