@@ -6,7 +6,18 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Faster on the R36S
+
+- The game itself now comes before its background work. It used to wait for it, which showed as short freezes,
+  even in calm flight.
+- Far less work for the graphics driver in every frame, and the processor and graphics chip now work at the
+  same time instead of taking turns.
+- A building that falls no longer freezes the game for a moment.
+- Dogfights with many planes are lighter.
+
+Starting a game
+
+- The runway, towns, trees and rocks round you are built behind the loading screen, not in front of your eyes.
 
 ## beta-2026.12.25-96 (25 December 2026)
 
