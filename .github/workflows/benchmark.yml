@@ -76,7 +76,7 @@ jobs:
           {
             echo "R36S benchmark kit, build \`$V\`. Not a game release: it measures frame times on the device."
             echo
-            echo "**R36S / PortMaster:** copy \`freehunt1943-bench.zip\` (do not unzip) to \`ports/PortMaster/autoinstall/\`, then open PortMaster. It installs into its own folder, \`freehunt1943bench\`, and never touches the installed game or its save. Run **Free Hunt 1943 Benchmark** from Ports (about an hour, hands off), then send back \`ports/freehunt1943bench/bench/\`. **Free Hunt 1943 Benchmark 10v10** plays a 10 vs 10 DOGFIGHT again and again with one thing changed each time (about 40 minutes); send back \`ports/freehunt1943bench/bench-10v10/\`."
+            echo "**R36S / PortMaster:** copy \`freehunt1943-bench.zip\` (do not unzip) to \`ports/PortMaster/autoinstall/\`, then open PortMaster. It installs into its own folder, \`freehunt1943bench\`, and never touches the installed game or its save. Run **Free Hunt 1943 Benchmark** from Ports (about 50 minutes, hands off; it plays every scene, a 10 vs 10 DOGFIGHT included), then send back everything in \`ports/freehunt1943bench/bench/\`."
           } > notes.md
           gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
           gh release create "$TAG" out/freehunt1943-bench.zip --title "R36S benchmark kit ($V)" --notes-file notes.md \
