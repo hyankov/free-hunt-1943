@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.25-97 (25 December 2026)
+
 Faster on the R36S
 
 - The game itself now comes before its background work. It used to wait for it, which showed as short freezes,
