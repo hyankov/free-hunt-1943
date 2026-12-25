@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.25-96 (25 December 2026)
+
 Free Hunt
 
 - Army bases: army camps and ammunition depots now stand in Free Hunt on both sides, guarded by heavy and
