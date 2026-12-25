@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.25-95 (25 December 2026)
+
 Tutorial
 
 - The training island is redrawn on the game's own land: farmland round the airfield, a snow-topped range,
