@@ -6,7 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Mustang, Thunderbolt, Hurricane, Meteor and B-25: the inside of the cockpit is all new, as the Spitfire's was last time.
+  Each has its own instrument panel, dials, side walls, seat, stick or wheel, throttles and windscreen frame. They run as
+  fast as before.
+- Trees come up far ahead and fade in when you fly low, instead of springing up close in front of you.
 
 ## beta-2026.12.26-101 (26 December 2026)
 
