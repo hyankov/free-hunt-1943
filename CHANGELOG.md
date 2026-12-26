@@ -6,7 +6,7 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- PLANES: the concrete under the big planes is now one seamless piece.
 
 ## beta-2026.12.26-98 (26 December 2026)
 
