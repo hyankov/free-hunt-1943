@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.26-98 (26 December 2026)
+
 About 60 FPS on the R36S
 
 - Finished pictures are now put on the screen separately, while the game already works on the next one. In the
