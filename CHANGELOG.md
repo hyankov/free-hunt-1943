@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.26-99 (26 December 2026)
+
 - PLANES: the concrete under the big planes is now one seamless piece.
 - UPDATE shows how far the download is: megabytes, percent and a bar. A download that breaks off carries on from where
   it was.
