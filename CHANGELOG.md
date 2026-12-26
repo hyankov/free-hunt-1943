@@ -6,7 +6,9 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- R36S: VIDEO > DETAILED GROUND is now on by default: fields, river banks and canyon rims are sharper. A benchmark on a
+  real R36S held 59 to 60 FPS with it low over the ground, round a town, in a storm, in a ten-plane fight and with 18
+  bombs going off. Your saved settings take it over once; you can turn it off again under OPTIONS > VIDEO.
 
 ## beta-2026.12.26-99 (26 December 2026)
 
