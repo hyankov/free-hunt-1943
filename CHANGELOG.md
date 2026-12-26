@@ -6,7 +6,9 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Spitfire: the inside of the cockpit is all new. Instruments with real glass, bezels and readable faces, worn paint,
+  switches, throttle quadrant, compass, seat, stick, gunsight and windscreen frame. It runs as fast as before. The other
+  planes are next.
 
 ## beta-2026.12.26-100 (26 December 2026)
 
