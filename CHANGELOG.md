@@ -6,7 +6,29 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+About 60 FPS on the R36S
+
+- Finished pictures are now put on the screen separately, while the game already works on the next one. In the
+  benchmark on a real R36S, flying, storms, ten-plane fights, bombing and the maps all run at 59 to 60 FPS.
+  The cockpit view ran at 39 before. No graphics were cut for it.
+- Less work for the processor in every frame: distant ground, radar, ships, vehicles and propellers.
+
+Maps and loading
+
+- The big map shows every square in view at once, rough at first, then sharp. No more waiting for empty squares.
+- Game sounds no longer play over the loading screen.
+
+Combat
+
+- Damage is damage: bullets, rockets, bombs and flak hurt whatever they hit, on either side. Friendly flak can hurt
+  you too.
+- Computer pilots, gunners, flak crews, tanks and ships hold their fire when one of their own is in the way.
+- Fuel and ammunition blowing up on the ground now hurts you if you fly too close.
+
+Main menu
+
+- The scene behind the menu has its own weather and time of day each time: sunrise, day or sunset, clear to stormy.
+- The flak bursts are gone from it, and the banks round the plane look like real grass.
 
 ## beta-2026.12.25-97 (25 December 2026)
 
