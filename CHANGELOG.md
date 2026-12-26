@@ -24,11 +24,22 @@ Combat
   you too.
 - Computer pilots, gunners, flak crews, tanks and ships hold their fire when one of their own is in the way.
 - Fuel and ammunition blowing up on the ground now hurts you if you fly too close.
+- Tank shells now hurt planes, men, ships and houses. Burning fuel, avalanches and the flood from a broken dam hurt
+  whatever they reach.
+- Computer planes crash into houses, hangars, bridges, trucks and ships, the same as you do. Ramming and hard landings
+  follow the same rules for everyone.
+- An explosion near a man under a parachute throws him aside and leaves him swinging. That includes you.
+
+Free Hunt
+
+- You start, and start again after going down, lined up on the runway and ready to take off. After changing planes you
+  still taxi from the hangar.
 
 Main menu
 
 - The scene behind the menu has its own weather and time of day each time: sunrise, day or sunset, clear to stormy.
 - The flak bursts are gone from it, and the banks round the plane look like real grass.
+- The small platforms beside the big planes now join the large one cleanly.
 
 ## beta-2026.12.25-97 (25 December 2026)
 
