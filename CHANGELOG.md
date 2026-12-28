@@ -6,7 +6,46 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Windows
+
+- Free Hunt 1943 now runs on Windows. Download `freehunt1943-windows.zip`, unzip it anywhere and run
+  `FreeHunt1943\freehunt1943.exe`. It starts full screen at your desktop's resolution (F11 or Alt+Enter for a window),
+  uses your processor's cores and starts with the view distance, terrain and trees turned up.
+- A new KEYS + MOUSE controller preset, the default on Windows: the mouse flies the plane, left button fires the guns,
+  right button the rockets, the wheel (or W and S) sets the throttle, A and D the rudder, and the middle button held
+  looks around. Plug in an Xbox controller and pick XBOX on the CONTROLS page. Menus work with Enter, Esc and the mouse.
+- ABOUT > CHECK FOR UPDATES works on Windows too.
+
+Controls
+
+- The CONTROLS page has presets: R36S, XBOX and CUSTOM. XBOX puts every button where it is on the R36S, so your hands
+  know the way, with the bumpers on the rudder and the triggers on guns and rockets. BUTTON NAMES and MENU SELECT let
+  CUSTOM name the buttons and pick which one selects in menus. Android starts on XBOX.
+
+Looks
+
+- Avalanches are a solid mass of snow rushing down the slope under a cloud of powder, and leave a real scar behind:
+  the broken edge where the slab let go, the scoured track, heaped snow, blocks and broken trees.
+- Trees come in four looks of every kind (oak, beech, birch, bushes; spruce, pine, fir; palms, cacti and more), better
+  painted, at the same speed.
+- New models for fuel dumps and ammunition dumps.
+- Spitfire cockpit: no more gap of sky between the canopy and the side of the cockpit.
+
+Combat
+
+- Anything in an avalanche's way is swept away and destroyed, planes flying low in front of it too.
+- New achievement SNIPER: hit an enemy plane with a rocket from 1 km or more. DEAD EYE, its Ace version, asks for a
+  fighter.
+- The kill camera no longer films rocket hits from close range, runs at twice the frame rate, replays more smoothly
+  and stays clear of the fireball.
+- DOGFIGHT: if you and the enemy's last plane go down within 5 seconds of each other, it is a draw.
+- The ground crew only refuels, repairs and rearms with the throttle at 0, for you and the AI alike.
+
+Map and HUD
+
+- A lost radar contact disappears as soon as anyone on your side sees the plane again, and its ghost lasts 10 seconds,
+  not 45.
+- FOE MARKERS and FRIEND MARKERS go back to WITHIN VIEW once.
 
 ## beta-2026.12.28-103 (28 December 2026)
 

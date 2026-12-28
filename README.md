@@ -33,11 +33,13 @@ Get the latest build from the **[Releases](../../releases)** page:
 
 - `freehunt1943.zip` for the R36S and other PortMaster handhelds (aarch64)
 - `free-hunt-1943.apk` for Android phones
+- `freehunt1943-windows.zip` for Windows PCs (64-bit)
 
 The newest build is always at these fixed links:
 
 - https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943.zip
 - https://github.com/hyankov/free-hunt-1943/releases/latest/download/free-hunt-1943.apk
+- https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943-windows.zip
 
 What's new in each release: see the **[Changelog](CHANGELOG.md)**.
 
@@ -65,6 +67,11 @@ What's new in each release: see the **[Changelog](CHANGELOG.md)**.
 ### Android
 
 Download the APK on the phone, open it and allow installs from that source when asked.
+
+### Windows
+
+Unzip `freehunt1943-windows.zip` anywhere and run `FreeHunt1943\freehunt1943.exe`. Windows may warn that the app is
+from an unknown publisher: choose **More info > Run anyway**. Your settings and saves are kept beside the exe.
 
 ## Updating
 
@@ -122,6 +129,14 @@ Android: install the new APK over the old one). Every update after it comes in b
 
 All buttons can be remapped in **OPTIONS > CONTROLS > BUTTONS**; stick dead zones and SWAP
 STICKS are in **OPTIONS > CONTROLS > STICKS**.
+
+### Windows (keyboard and mouse)
+
+- **Fly:** move the mouse; it eases back to centre when you let go. **A / D** rudder.
+- **Guns:** left mouse button. **Rockets / bombs:** right mouse button.
+- **Throttle:** mouse wheel, or **W / S**. **Look around:** hold the middle mouse button and move the mouse.
+- **Menus:** Enter picks, Esc goes back, or click. **F11** or **Alt+Enter** switches full screen.
+- With an Xbox controller plugged in, pick **XBOX** as the PRESET in **OPTIONS > CONTROLS**.
 
 ### Android
 
