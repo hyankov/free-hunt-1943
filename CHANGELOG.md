@@ -6,7 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- R36S: flying near and above the clouds no longer slows the game down. Over 1,200 m it could drop to about half its
+  usual frame rate.
+- Fewer hitches when new things come into view: craters, roads, railways and runways are now built in the background, and
+  parachutes, ships, tanks and guns are made ready while the game loads.
 
 ## beta-2026.12.26-102 (26 December 2026)
 
