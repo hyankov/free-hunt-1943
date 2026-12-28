@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.28-103 (28 December 2026)
+
 Speed
 
 - R36S: flying near and above the clouds should no longer slow the game down. Over 1,200 m it could drop to about half
