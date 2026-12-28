@@ -6,10 +6,47 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-- R36S: flying near and above the clouds no longer slows the game down. Over 1,200 m it could drop to about half its
-  usual frame rate.
-- Fewer hitches when new things come into view: craters, roads, railways and runways are now built in the background, and
-  parachutes, ships, tanks and guns are made ready while the game loads.
+Speed
+
+- R36S: flying near and above the clouds should no longer slow the game down. Over 1,200 m it could drop to about half
+  its usual frame rate.
+- Fewer hitches when new things come into view: craters, roads, bridges, railways, runways, dams, rock formations and
+  landmarks are now built in the background, and parachutes, ships, tanks and guns are made ready while the game loads.
+
+Android
+
+- Fixed: the inside of the cockpits was black on phones.
+
+Looks
+
+- Every mystery landmark (the ? on the map) has a new, detailed model: shipwrecks, the U-boat, the flying boat, the
+  lighthouse, the radar station, the rocket site, castles, the airship, the observatory, the mine and the rest.
+- Planes burn at their engines and fuel tanks as they go down, and the tanks may blow up one after another on the way.
+  Trees near an explosion can catch fire, and the fire can spread.
+- The B-25's tail gunner and bomb aimer have proper positions of their own.
+- Muzzle fire sits in front of the guns, not back over the wings, and looks right from the cockpit, clear and chase
+  views.
+- Shells from flak, ships, tanks and shore guns fly as glowing shells with a thin fading tail, not as bars of light.
+
+Combat
+
+- Fighters on both sides now head home when they run short of fuel. If they can't make it, they land in a field or bail
+  out. Badly damaged ones may go home for repairs. In DOGFIGHT too.
+- Field strips and roads shake the plane less than open ground does, and landing on a road is as safe as on a runway.
+
+Messages and sound
+
+- Points for a kill show next to what you destroyed, not in the message list. OPTIONS > GAME > SCORE LABELS turns them
+  off.
+- Critical hits are one word: ENGINE, WING, TAIL, BRIDGE and so on. Damage to your own plane shows only on the AIRFRAME
+  card.
+- When the enemy calls for fighters, it is a radio message in red from whoever is calling. Radio lines are shorter, and
+  there is less chatter in DOGFIGHT.
+- A soft chime when you score. OPTIONS > SOUND has switches for it (KILL CHIME) and for the clang of your hits (HIT
+  SOUND).
+- OPTIONS > GAME > TASK OFFERS: turn it off and no tasks are offered.
+- The map marks our transports in COVER THE DROP and our tanks in SUPPORT OUR ARMOUR.
+- The screen after a crash says what the game is loading.
 
 ## beta-2026.12.26-102 (26 December 2026)
 
