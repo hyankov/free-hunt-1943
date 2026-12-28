@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.28-105 (28 December 2026)
+
 Windows
 
 - Free Hunt 1943 now runs on Windows. Download `freehunt1943-windows.zip`, unzip it anywhere and run
