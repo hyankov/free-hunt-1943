@@ -6,7 +6,43 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Your plane
+
+- Wheels fold up into their wells and come down again instead of popping in and out of sight.
+- Touch down without the wheels fully down and it is a belly landing: you may walk away from it, but it breaks the
+  undercarriage and, by chance, more of the plane, and leaves a furrow in the ground behind you. The same for the AI.
+- The undercarriage can be hit: wheels jammed up or down, or one wheel shot away.
+- The air brake can be hit too: sluggish, jammed, or working on one side only, which pulls the plane round when you
+  use it. On every plane, yours and theirs.
+- Flying through a tree is no longer always fatal: slow, you mow through it and take damage.
+- The damage to your plane is shown as a row of dashboard lamps in the top right corner (engine, fuel leak, airframe,
+  wing, tail, guns, undercarriage, air brake, electrics, radar), yellow through orange to deep red, with a count when
+  several of one kind are hurt. The AIRFRAME card is gone.
+- On a carrier's deck your plane moves with the ship, as the AI's do, and leaving the deck keeps her speed.
+
+Bomber
+
+- The bomb aimer's sight has one mark: the cross is where a bomb let go now would land. It has a dark outline so it
+  reads against any ground.
+- Bombs leave the bay only when they would fall clear of it: in a banked turn yes, inverted, in a pushover or a hard
+  skid no.
+- The bomb aimer's look comes back as FREE LOOK RESET says, like every other view.
+
+Map and HUD
+
+- The radar is the cockpit's scope in every view. Planes and big ships further than 2 km show as red or green arcs on
+  its rim, longer and brighter the nearer they are.
+
+Looks
+
+- Rivers are drawn as smooth water along their curves instead of stepped banks, lakes and the sea no longer show
+  straight lines across them, shores are sharper, and far desert cliffs shift less as you come closer.
+- Runway lights carry much further through fog, rain and cloud, glow in the murk around them, and stand on proper
+  light fittings. The white boxes along the runways are gone.
+
+Controls
+
+- The tutorial's words name the right keys and mouse buttons with KEYS + MOUSE.
 
 ## beta-2026.12.28-105 (28 December 2026)
 
