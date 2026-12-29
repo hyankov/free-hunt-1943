@@ -6,7 +6,29 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Multiplayer
+
+- Everyone in a game sees every shot: rockets, bombs, flak, ships' and tanks' guns, gunners' tracers. Players' and AI
+  planes smoke and burn the same in every game.
+- One time of day for everyone: no hours pass on a respawn in multiplayer, and the host's clock and weather keep all
+  games in step.
+- Players' planes make their own radio calls (wheels up, bingo fuel, taking heavy damage, engaging, on final, bailing
+  out).
+- Co-op tasks are everyone's: when one player accepts, the task is the whole group's; each player is credited for his
+  own part.
+- Co-op takes up to 8 players; a DOGFIGHT side takes as many players as the round has fighters a side.
+- In co-op, other players are white on the radar, and the map's legend shows how many players are in.
+- In a DOGFIGHT everyone starts the round together, once all games have loaded.
+- Players' ranks show as insignia, never words; players on their wheels show on the airfield plan.
+- HOST page: VISIBILITY - PUBLIC / CODE ONLY / PRIVATE; the address shown is the right one on Windows.
+
+Also
+
+- The cockpit's rear-view mirror shows a real picture of what is behind you (clouds and rain in it too). VIDEO > REAL
+  MIRROR, on by default on Windows and Android, off on the R36S.
+- In the clear and chase views, speed, height, throttle, fuel and rockets are dashboard lamps bottom right.
+- The menu scene's windsock is the game's own, flying in the scene's wind.
+- The update check works over any network, mobile data included, not only Wi-Fi.
 
 ## beta-2026.12.29-109 (29 December 2026)
 
