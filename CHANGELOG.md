@@ -6,7 +6,22 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Multiplayer (new: START - MULTIPLAYER)
+
+- Play Free Hunt together (co-op) or a team DOGFIGHT with friends, humans on either side, with or without AI pilots
+  filling the teams.
+- HOST A GAME: pick co-op or DOGFIGHT, the world, AI pilots and an optional password. JOIN A GAME by address or by a
+  six-letter game code. FIND A GAME lists the open games on the Internet, and games on your own Wi-Fi first.
+- Joining works through home routers with nothing to set up; for strict routers the game falls back to a relay, so
+  no port forwarding is needed.
+- Other players' boxes and map marks show their rank and call sign with a white diamond; a call sign already taken
+  gets a number. Friendly players are always on your map.
+- In co-op you start on one runway together and respawn near a friend; what is destroyed, and what you explore on the
+  map, is shared by everyone.
+- In a multiplayer game auto aim is off, markers are WITHIN VIEW, there is no pause and no kill camera, and the
+  host's clock and weather rule. Your own settings come back when you leave.
+- A dropped connection reconnects by itself for 45 seconds while you fly on; the game says when there is no network,
+  no answer, a wrong password or a full game, and shows a NETWORK card when the link lags.
 
 ## beta-2026.12.29-106 (29 December 2026)
 
