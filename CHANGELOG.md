@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.29-109 (29 December 2026)
+
 Multiplayer (new: START - MULTIPLAYER)
 
 - Play Free Hunt together (co-op) or a team DOGFIGHT with friends, humans on either side, with or without AI pilots
