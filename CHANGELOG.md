@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.29-112 (29 December 2026)
+
 Multiplayer
 
 - DOGFIGHT 2 v 2 pairs by who is playing: a player alone on his side gets an AI wingman, a side of two players flies
