@@ -6,7 +6,13 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Multiplayer
+
+- A crash's explosion and crater now depend on the plane's size, its speed, the fuel left and the rockets and bombs
+  still on board, the same for you, the AI and other players.
+- Damage to bridges, railway trestles and dams that are still standing is now shared by everyone in the game.
+- Lightning, hits on standing things and avalanches can no longer be lost on a bad connection.
+- Players on older versions must update to join games of this version.
 
 ## beta-2026.12.29-112 (29 December 2026)
 
