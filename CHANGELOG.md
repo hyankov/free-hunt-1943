@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.29-113 (29 December 2026)
+
 Multiplayer
 
 - A crash's explosion and crater now depend on the plane's size, its speed, the fuel left and the rockets and bombs
