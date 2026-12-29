@@ -19,6 +19,8 @@ Multiplayer
 - Co-op takes up to 8 players; a DOGFIGHT side takes as many players as the round has fighters a side.
 - In co-op, other players are white on the radar, and the map's legend shows how many players are in.
 - In a DOGFIGHT everyone starts the round together, once all games have loaded.
+- Other players' and the host's planes, vehicles and ships look the same in every game: shot-away wheels, dead
+  engines, holes, where they burn, a jettisoned canopy, knocked-out guns and ship damage all show.
 - Players' ranks show as insignia, never words; players on their wheels show on the airfield plan.
 - HOST page: VISIBILITY - PUBLIC / CODE ONLY / PRIVATE; the address shown is the right one on Windows.
 
