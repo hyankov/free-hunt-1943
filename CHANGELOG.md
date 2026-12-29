@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.29-106 (29 December 2026)
+
 Your plane
 
 - Wheels fold up into their wells and come down again instead of popping in and out of sight.
