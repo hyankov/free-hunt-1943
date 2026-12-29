@@ -6,7 +6,24 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Multiplayer
+
+- DOGFIGHT 2 v 2 pairs by who is playing: a player alone on his side gets an AI wingman, a side of two players flies
+  without one and the AI side is an ace with his wingman. Bigger rounds have no fixed pairs: the AI forms up and
+  works together on its own. Single player is unchanged.
+- No AI wingmen in co-op Free Hunt.
+- "X JOINED THE GAME" and "X LEFT THE GAME" notices, with a chime of their own (SOUND > PLAYER CHIME).
+- The pause menu no longer shuts your engine off in a multiplayer game.
+- TASK OFFERS is always on in a multiplayer game, and the settings a game holds are greyed out instead of flashing
+  a message.
+- Co-op: more enemies wherever more players fly together, and a fair share round a player who splits off.
+- Shell holes on ships show for everyone in the game.
+- Everyone in a game now sees the same world: lightning bolts, a pilot bailing out and his empty plane falling,
+  searchlights and flak following the same plane, critical hits and fuel tanks going up on falling planes, hits on
+  houses, hangars and gun sites, avalanches, craters and scorch marks, belly landing furrows, and trees, vehicles and
+  fuel burning.
+- You can only join a game of the same version. FIND A GAME shows another version's game with its version, and
+  joining one tells you which version the host has and which you have.
 
 ## beta-2026.12.29-111 (29 December 2026)
 
