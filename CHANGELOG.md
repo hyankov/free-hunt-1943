@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.29-111 (29 December 2026)
+
 Multiplayer
 
 - Everyone in a game sees every shot: rockets, bombs, flak, ships' and tanks' guns, gunners' tracers. Players' and AI
