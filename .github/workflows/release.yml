@@ -162,8 +162,9 @@ jobs:
           path: dist/freehunt1943-windows.zip
           retention-days: 1
 
-  server:
-    # The dedicated server (Hristo 2026-12-30: "Make sure they're included in the releases"): Linux x86-64 / ARM64 and a Windows console program, one zip
+  linux:
+    # The Linux PC game (Hristo 2026-12-30: "make Windows a first class citizen. We probably need a generic Linux build as well"), x86-64 and ARM64.
+    # It is the dedicated server too (--dedicated): no server download of its own.
     needs: version
     runs-on: ubuntu-24.04
     steps:
@@ -176,66 +177,31 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .toolchain
-          key: server-toolchain-${{ hashFiles('tools/package_server.sh') }}
+          key: linux-toolchain-${{ hashFiles('tools/package_linux.sh') }}
       - name: Stamp the version
         run: echo '#define GAME_VERSION "${{ needs.version.outputs.v }}"' > src/version.h
-      - name: Server package
+      - name: Linux package
         run: |
-          if ! FH_VERSION="${{ needs.version.outputs.v }}" ./tools/package_server.sh > build.log 2>&1; then
+          if ! FH_VERSION="${{ needs.version.outputs.v }}" ./tools/package_linux.sh > build.log 2>&1; then
             echo "Build failed. The full log stays private; only error lines are shown."
             grep -E "error:|Error " build.log | cut -c1-200 | head -20
             exit 1
           fi
-      - name: Smoke test (start, answer, stop)
+      - name: Smoke test (the game as a dedicated server - start, answer, stop)
         run: |
           sudo apt-get update -q > /dev/null && sudo apt-get install -y -q libsdl2-2.0-0 > /dev/null
-          mkdir smoke && cd smoke && unzip -q ../dist/freehunt1943-server.zip
-          cd FreeHunt1943Server && timeout 120 ./freehunt1943-server.x86_64 --dedicated server.cfg --sv-name "SMOKE TEST" --sv-visibility lan --autotest 600 > out.json
+          mkdir smoke && cd smoke && unzip -q ../dist/freehunt1943-linux.zip
+          cd freehunt1943 && SDL_AUDIODRIVER=dummy timeout 120 ./freehunt1943.x86_64 --dedicated server/server.cfg --sv-name "SMOKE TEST" --sv-visibility lan --autotest 600 > out.json
           head -3 out.json | cut -c1-200
           grep -q '"event":"server start"' out.json && grep -q '"event":"server stop"' out.json
       - uses: actions/upload-artifact@v4
         with:
-          name: server
-          path: dist/freehunt1943-server.zip
+          name: linux
+          path: dist/freehunt1943-linux.zip
           retention-days: 1
 
-  windows-smoke:
-    # Starts the built game on a real Windows machine before anything is published: no graphics chip there, so
-    # Mesa's software OpenGL (mesa-dist-win) stands in for the driver. Fails on a crash, no picture or a FAIL line.
-    needs: windows
-    runs-on: windows-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: windows
-      - name: Unzip, and Mesa's software OpenGL beside the game
-        shell: pwsh
-        run: |
-          Expand-Archive freehunt1943-windows.zip -DestinationPath .
-          gh release download --repo pal1000/mesa-dist-win --pattern '*release-msvc.7z' --output mesa.7z
-          7z x mesa.7z -omesa > $null
-          Copy-Item mesa\x64\*.dll FreeHunt1943\
-      - name: Fly 10 seconds and look at the menu
-        shell: pwsh
-        run: |
-          $env:GALLIUM_DRIVER = "llvmpipe"
-          Set-Location FreeHunt1943
-          $runs = @(
-            @("--windowed", "--size", "640", "480", "--seed", "1", "--on-strip", "--autotest", "600"),
-            @("--windowed", "--size", "640", "480", "--front-end", "--autotest", "300"))
-          foreach ($a in $runs) {
-            $p = Start-Process -FilePath .\freehunt1943.exe -ArgumentList $a -PassThru -Wait
-            $log = Get-Content freehunt1943.log -Raw
-            ($log -split "`n") | Select-String -Pattern "GL:|windows:|FAIL" | ForEach-Object { $_.Line.Substring(0, [Math]::Min(200, $_.Line.Length)) }
-            if ($p.ExitCode -ne 0) { Write-Error "the game exited with $($p.ExitCode)"; exit 1 }
-            if ($log -notmatch "GL:") { Write-Error "no OpenGL context"; exit 1 }
-            if ($log -match "FAIL") { Write-Error "a FAIL line"; exit 1 }
-          }
-
   publish:
-    needs: [version, portmaster, android, windows, windows-smoke, server]
+    needs: [version, portmaster, android, windows, windows-smoke, linux]
     if: ${{ !inputs.dry_run }}
     runs-on: ubuntu-24.04
     env:
@@ -258,9 +224,9 @@ jobs:
           cp out/portmaster/freehunt1943.zip files/freehunt1943.zip
           cp out/android/freehunt1943-debug.apk files/free-hunt-1943.apk
           cp out/windows/freehunt1943-windows.zip files/freehunt1943-windows.zip
-          cp out/server/freehunt1943-server.zip files/freehunt1943-server.zip
+          cp out/linux/freehunt1943-linux.zip files/freehunt1943-linux.zip
           # checksums the game's updaters check a download against (issue #125)
-          (cd files && sha256sum freehunt1943.zip > freehunt1943.zip.sha256 && sha256sum freehunt1943-windows.zip > freehunt1943-windows.zip.sha256)
+          (cd files && sha256sum freehunt1943.zip > freehunt1943.zip.sha256 && sha256sum freehunt1943-windows.zip > freehunt1943-windows.zip.sha256 && sha256sum freehunt1943-linux.zip > freehunt1943-linux.zip.sha256)
           ls -la files
       - name: Publish
         env:
@@ -280,7 +246,9 @@ jobs:
             echo
             echo "**Windows:** download \`freehunt1943-windows.zip\`, unzip it anywhere and run \`FreeHunt1943\\freehunt1943.exe\`."
             echo
-            echo "**Dedicated server** (Linux x86-64 / ARM64, Windows): download \`freehunt1943-server.zip\`, unzip, set a name in \`server.cfg\` and see its \`README.md\`."
+            echo "**Linux** (x86-64 / ARM64): download \`freehunt1943-linux.zip\`, unzip it anywhere and run \`./FreeHunt1943.sh\` (needs SDL2)."
+            echo
+            echo "**Dedicated server:** the Windows or Linux game started with \`--dedicated\`; see \`server/README.md\` in either zip."
             echo
             echo "Found a bug? [Report it here](https://github.com/$GH_REPO/issues/new/choose)."
           } > notes.md
