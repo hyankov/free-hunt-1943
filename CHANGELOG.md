@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.30-120 (30 December 2026)
+
 - FIND A GAME's list fills the screen, shows the top 100 games and scrolls (up/down a row, left/right a page,
   or tap the arrows on a phone). [Y] searches the games' names, e.g. a friend's call sign; a game that isn't
   listed can still be joined by its code under JOIN A GAME.
