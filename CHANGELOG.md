@@ -6,7 +6,17 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+Multiplayer
+
+- Other players are shown on every map as white planes in their side's green or red outline.
+- In co-op, a player who leaves or loses his connection leaves his plane behind with a dead pilot; when he comes back he gets a new plane.
+- A DOGFIGHT round that has already started can't be joined and no longer shows in FIND A GAME or the LAN list.
+- Planes leaving or returning to the parked line now look the same in every player's game.
+
+Fixes
+
+- Fixed a crash when a ship was hit many times.
+- Fixed a stutter when rock formations and landmarks came into view.
 
 ## beta-2026.12.29-113 (29 December 2026)
 
