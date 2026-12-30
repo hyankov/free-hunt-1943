@@ -6,6 +6,10 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+_Nothing yet._
+
+## beta-2026.12.30-114 (30 December 2026)
+
 Multiplayer
 
 - Other players are shown on every map as white planes in their side's green or red outline.
