@@ -200,6 +200,41 @@ jobs:
           path: dist/freehunt1943-linux.zip
           retention-days: 1
 
+  windows-smoke:
+    # Starts the built game on a real Windows machine before anything is published: no graphics chip there, so
+    # Mesa's software OpenGL (mesa-dist-win) stands in for the driver. Fails on a crash, no picture or a FAIL line.
+    needs: windows
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows
+      - name: Unzip, and Mesa's software OpenGL beside the game
+        shell: pwsh
+        run: |
+          Expand-Archive freehunt1943-windows.zip -DestinationPath .
+          gh release download --repo pal1000/mesa-dist-win --pattern '*release-msvc.7z' --output mesa.7z
+          7z x mesa.7z -omesa > $null
+          Copy-Item mesa\x64\*.dll FreeHunt1943\
+      - name: Fly 10 seconds and look at the menu
+        shell: pwsh
+        run: |
+          $env:GALLIUM_DRIVER = "llvmpipe"
+          Set-Location FreeHunt1943
+          $runs = @(
+            @("--windowed", "--size", "640", "480", "--seed", "1", "--on-strip", "--autotest", "600"),
+            @("--windowed", "--size", "640", "480", "--front-end", "--autotest", "300"))
+          foreach ($a in $runs) {
+            $p = Start-Process -FilePath .\freehunt1943.exe -ArgumentList $a -PassThru -Wait
+            $log = Get-Content freehunt1943.log -Raw
+            ($log -split "`n") | Select-String -Pattern "GL:|windows:|FAIL" | ForEach-Object { $_.Line.Substring(0, [Math]::Min(200, $_.Line.Length)) }
+            if ($p.ExitCode -ne 0) { Write-Error "the game exited with $($p.ExitCode)"; exit 1 }
+            if ($log -notmatch "GL:") { Write-Error "no OpenGL context"; exit 1 }
+            if ($log -match "FAIL") { Write-Error "a FAIL line"; exit 1 }
+          }
+
   publish:
     needs: [version, portmaster, android, windows, windows-smoke, linux]
     if: ${{ !inputs.dry_run }}
