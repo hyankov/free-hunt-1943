@@ -18,6 +18,11 @@ for yourself.
 The trailer: **[watch the short cut](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-preview.mp4)** (33 s) or
 **[the full trailer](https://github.com/hyankov/free-hunt-1943/raw/main/docs/free-hunt-1943-trailer.mp4)** (98 s, MP4, 720p, 32 MB).
 
+Gameplay, one unbroken take each, straight from the game with its own sound (MP4, 720p):
+- **[Dogfight](https://github.com/hyankov/free-hunt-1943/raw/main/docs/gameplay-dogfight.mp4)**: a Mustang in a five-fighter furball (72 s, 26 MB)
+- **[Ground attack](https://github.com/hyankov/free-hunt-1943/raw/main/docs/gameplay-ground-attack.mp4)**: a Thunderbolt's rockets into a tank column (44 s, 31 MB)
+- **[Dogfight round](https://github.com/hyankov/free-hunt-1943/raw/main/docs/gameplay-dogfight-round.mp4)**: the last minute of a 2 v 2 DOGFIGHT round in a Spitfire, down to VICTORY (61 s, 27 MB)
+
 
 | | |
 |---|---|
