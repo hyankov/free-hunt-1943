@@ -6,6 +6,9 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
+- FIND A GAME's list fills the screen, shows the top 100 games and scrolls (up/down a row, left/right a page,
+  or tap the arrows on a phone). [Y] searches the games' names, e.g. a friend's call sign; a game that isn't
+  listed can still be joined by its code under JOIN A GAME.
 - Dedicated servers: run a co-op or DOGFIGHT game on its own, with no screen and no player, on your own
   network or on the Internet. A new download, `freehunt1943-server.zip`, has Linux x86-64, Linux ARM64 and
   Windows versions. Set it up in `server.cfg`, or override any setting on the command line. A co-op world

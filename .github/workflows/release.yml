@@ -188,7 +188,7 @@ jobs:
           fi
       - name: Smoke test (start, answer, stop)
         run: |
-          sudo apt-get install -y -q libsdl2-2.0-0 > /dev/null
+          sudo apt-get update -q > /dev/null && sudo apt-get install -y -q libsdl2-2.0-0 > /dev/null
           mkdir smoke && cd smoke && unzip -q ../dist/freehunt1943-server.zip
           cd FreeHunt1943Server && timeout 120 ./freehunt1943-server.x86_64 --dedicated server.cfg --sv-name "SMOKE TEST" --sv-visibility lan --autotest 600 > out.json
           head -3 out.json | cut -c1-200
