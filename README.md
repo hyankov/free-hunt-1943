@@ -21,9 +21,9 @@ The trailer: **[watch the short cut](https://github.com/hyankov/free-hunt-1943/r
 
 | | |
 |---|---|
-| ![Dusk over the hills](docs/sunset.png) | ![Dogfight](docs/dogfight.png) |
-| ![B-17s under attack](docs/fortresses.png) | ![Rockets on a tank column](docs/rockets.png) |
-| ![Into a thunderstorm](docs/storm.png) | ![An airfield from above](docs/airfield.png) |
+| ![Over a thunderstorm](docs/above-the-storm.jpg) | ![Take-off](docs/take-off.jpg) |
+| ![Dogfight](docs/dogfight.jpg) | ![An avalanche from the cockpit](docs/avalanche.jpg) |
+| ![A destroyer going down](docs/destroyer.jpg) | ![Rockets into a wood](docs/woods-burning.jpg) |
 
 > This repository is for players: downloads (on the Releases page) and the place to report
 > bugs and share ideas. The game is in beta, so expect rough edges and please tell us about them.
