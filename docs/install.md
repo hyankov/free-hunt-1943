@@ -1,5 +1,25 @@
 # Installing Free Hunt 1943
 
+## Windows
+
+Unzip `freehunt1943-windows.zip` anywhere and run `FreeHunt1943\freehunt1943.exe`. Windows may warn that the app is
+from an unknown publisher: choose **More info > Run anyway**. It starts full screen at your desktop's resolution (F11 or
+Alt+Enter for a window), with keys + mouse; plug in an Xbox (or other) controller and pick its preset in OPTIONS > CONTROLS.
+Your settings, logbook, world and `freehunt1943.log` are kept beside the exe, never in the download.
+
+## Linux
+
+Unzip `freehunt1943-linux.zip` anywhere and run `./FreeHunt1943.sh`. It runs on 64-bit x86 and ARM (it picks the right
+one by itself) and needs SDL2:
+
+- Debian, Ubuntu, Mint, Raspberry Pi OS: `sudo apt install libsdl2-2.0-0`
+- Fedora: `sudo dnf install SDL2`
+- Arch: `sudo pacman -S sdl2`
+
+Like on Windows it starts full screen at your desktop's resolution (F11 or Alt+Enter for a window, or
+`./FreeHunt1943.sh --windowed`), with keys + mouse; settings, logbook, world and `log.txt` are kept in its
+`freehunt1943` folder, never in the download.
+
 ## R36S and other PortMaster handhelds (autoinstall)
 
 1. Copy `freehunt1943.zip` **as it is, without unzipping it** to
@@ -22,11 +42,6 @@
 ## Android
 
 Download the APK on the phone, open it and allow installs from that source when asked.
-
-## Windows
-
-Unzip `freehunt1943-windows.zip` anywhere and run `FreeHunt1943\freehunt1943.exe`. Windows may warn that the app is
-from an unknown publisher: choose **More info > Run anyway**. Your settings and saves are kept beside the exe.
 
 ## The dedicated server
 

@@ -6,6 +6,8 @@ under the title. Open **ABOUT** and pick **UPDATE**: the game downloads the new 
 it and starts again by itself. Your settings, logbook and world are kept. You can also pick
 **CHECK FOR UPDATES** in ABOUT at any time.
 
+- **Windows and Linux:** the new files go in over the old ones in the game's folder (the old ones are kept
+  until it has started again), then the game starts again by itself.
 - **R36S:** the download and install happen inside the game (it shows the megabytes as they come
   in; don't turn the device off while it says INSTALLING).
 - **Android:** the first time, Android may ask you to allow the game to install apps: allow it,

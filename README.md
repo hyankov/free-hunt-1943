@@ -2,7 +2,8 @@
 
 ![Free Hunt 1943](docs/title.png)
 
-A free arcade WW2 air combat game for the **R36S** (PortMaster) and **Android**.
+A free arcade WW2 air combat game for **Windows**, **Linux**, **Android** and the **R36S** (and other PortMaster handhelds).
+Solo, co-op or team dogfights over the Internet or your own network.
 
 Climb into a Spitfire, Hurricane, Mustang, Thunderbolt or even a Meteor jet and fly as long as you like over an endless world that is new every
 time: green highlands, desert canyons, snowy peaks and open sea, through changing weather
@@ -33,29 +34,34 @@ Get the latest build from the **[Releases](../../releases)** page (these links a
 
 | | |
 |---|---|
-| R36S and other PortMaster handhelds | [freehunt1943.zip](https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943.zip) |
-| Android | [free-hunt-1943.apk](https://github.com/hyankov/free-hunt-1943/releases/latest/download/free-hunt-1943.apk) |
 | Windows (64-bit) | [freehunt1943-windows.zip](https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943-windows.zip) |
-| Dedicated server (Linux, Raspberry Pi, Windows) | [freehunt1943-server.zip](https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943-server.zip) |
+| Linux (64-bit x86 or ARM) | [freehunt1943-linux.zip](https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943-linux.zip) |
+| Android | [free-hunt-1943.apk](https://github.com/hyankov/free-hunt-1943/releases/latest/download/free-hunt-1943.apk) |
+| R36S and other PortMaster handhelds | [freehunt1943.zip](https://github.com/hyankov/free-hunt-1943/releases/latest/download/freehunt1943.zip) |
 
-What's new in each release: the **[Changelog](CHANGELOG.md)**.
+A dedicated server is the Windows or Linux game started with `--dedicated`: see [Dedicated server](docs/dedicated-server.md).
+
+What's new in the latest release: the **[Changelog](CHANGELOG.md)**.
 
 ## Quick start
 
-- **R36S:** copy `freehunt1943.zip` *still zipped* to `ports/PortMaster/autoinstall/` on the SD card, open
-  PortMaster once and restart. **Android:** open the APK. **Windows:** unzip and run `freehunt1943.exe`.
+- **Windows:** unzip anywhere and run `FreeHunt1943\freehunt1943.exe`. **Linux:** unzip and run `./FreeHunt1943.sh`
+  (needs SDL2). **Android:** open the APK. **R36S:** copy `freehunt1943.zip` *still zipped* to
+  `ports/PortMaster/autoinstall/` on the SD card, open PortMaster once and restart.
   More in [Installing](docs/install.md).
 - The game updates itself: when a new version is out, the main menu says so; pick **ABOUT > UPDATE**.
   See [Updating](docs/updating.md).
 - New to it? Fly the **TUTORIAL** from the main menu: it teaches your own controls.
+- Windows and Linux start with keys + mouse: the mouse flies, left button guns, right button rockets, wheel throttle;
+  plug in a controller and pick its preset in OPTIONS > CONTROLS.
 - R36S essentials: left stick flies, R1 guns, L1 rockets, D-pad up/down throttle, L2 + R2 brakes, hold A for
   the map, Y changes the view, hold R3 to bail out. All the buttons: [Controls](docs/controls.md).
 
 ## Documentation
 
-- [Installing](docs/install.md): R36S (SD card or over Wi-Fi), Android, Windows
+- [Installing](docs/install.md): Windows, Linux, Android, R36S (SD card or over Wi-Fi)
 - [Updating](docs/updating.md): how the game updates itself
-- [Controls](docs/controls.md): R36S and gamepads, keyboard and mouse, touch screen
+- [Controls](docs/controls.md): keyboard and mouse, Xbox and other gamepads, R36S, touch screen
 - [Game manual](docs/manual.md): modes, flying, airfields, tasks, damage, bailing out, career
 - [Multiplayer](docs/multiplayer.md): hosting, joining, game codes, finding a game
 - [Dedicated server](docs/dedicated-server.md): running a server on a PC, a Raspberry Pi or in the cloud
