@@ -156,6 +156,34 @@ STICKS are in **OPTIONS > CONTROLS > STICKS**.
 
 A connected gamepad works too (same buttons as above) and hides the touch controls.
 
+## Run a dedicated server
+
+Host a game that runs on its own, with no screen and no player of its own: on a spare PC on your
+own network, or on a cloud machine for players on the Internet. It is the game itself, so the world,
+AI and rules are the same as when a player hosts.
+
+1. Download `freehunt1943-server.zip` from the [latest release](../../releases/latest) and unzip it.
+2. Open `server.cfg` and set `name` (it's required: the name the server lists show). Every other
+   setting is explained in that file: co-op or DOGFIGHT, port, password, public list or LAN only,
+   the daily world reset, fighters a side, AI pilots, the round's length.
+3. Start it:
+   - Linux x86-64: `./freehunt1943-server.x86_64 --dedicated server.cfg`
+     (needs SDL2: `sudo apt install libsdl2-2.0-0`)
+   - Linux ARM64 (Raspberry Pi 3 or newer on a 64-bit OS, Oracle Ampere ...): `./freehunt1943-server.aarch64 --dedicated server.cfg`
+   - Windows: `freehunt1943-server.exe --dedicated server.cfg` from a Command Prompt
+
+Any setting can also go on the command line, and the command line wins over the file. That way one file
+can serve several servers started from scripts:
+`--dedicated server.cfg --sv-name "EU DOGFIGHT" --sv-mode dogfight --sv-port 27944`.
+
+For Internet play, open or forward UDP port 27943 (or the one you set). Players find a public server
+in MULTIPLAYER > FIND A GAME, marked with a server icon and sorted by ping.
+
+The server writes nothing to disk. Its output is a log, one JSON line per event: who joined and left,
+with call sign, IP address and UTC time, plus rounds and world resets. Cloud hosts read it as it is.
+To keep it yourself, redirect it to a file: `... --dedicated server.cfg >> server.log`.
+The `README.md` inside the zip covers running it as a service.
+
 ## Report a bug or share an idea
 
 - **Bugs:** open an [issue](../../issues/new/choose) with the *Bug report* form. The device,

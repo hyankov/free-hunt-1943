@@ -6,7 +6,16 @@ downloaded, from the [Releases](../../releases) page.
 
 ## Next release
 
-_Nothing yet._
+- Dedicated servers: run a co-op or DOGFIGHT game on its own, with no screen and no player, on your own
+  network or on the Internet. A new download, `freehunt1943-server.zip`, has Linux x86-64, Linux ARM64 and
+  Windows versions. Set it up in `server.cfg`, or override any setting on the command line. A co-op world
+  can be made anew every day with everyone staying in. DOGFIGHT rounds start, end and follow each other by
+  themselves. Its log is JSON lines of who joined and left, with call sign, IP address and UTC time.
+- Every multiplayer game has a name. A hosted game defaults to "YOUR CALL SIGN'S GAME"; change it on
+  MULTIPLAYER > HOST A GAME > NAME. A game can't be hosted without a proper name.
+- FIND A GAME is a table: name, game, players, lock and ping, sorted by ping from lowest to highest.
+  Dedicated servers have a server icon, and official servers an OFFICIAL badge.
+- A game you host from the menus keeps a daily log of who joined and left, beside your settings.
 
 ## beta-2026.12.30-114 (30 December 2026)
 

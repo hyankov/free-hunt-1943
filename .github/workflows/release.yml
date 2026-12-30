@@ -162,6 +162,43 @@ jobs:
           path: dist/freehunt1943-windows.zip
           retention-days: 1
 
+  server:
+    # The dedicated server (Hristo 2026-12-30: "Make sure they're included in the releases"): Linux x86-64 / ARM64 and a Windows console program, one zip
+    needs: version
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.SOURCE_REPO }}
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+      - uses: actions/cache@v4
+        with:
+          path: .toolchain
+          key: server-toolchain-${{ hashFiles('tools/package_server.sh') }}
+      - name: Stamp the version
+        run: echo '#define GAME_VERSION "${{ needs.version.outputs.v }}"' > src/version.h
+      - name: Server package
+        run: |
+          if ! FH_VERSION="${{ needs.version.outputs.v }}" ./tools/package_server.sh > build.log 2>&1; then
+            echo "Build failed. The full log stays private; only error lines are shown."
+            grep -E "error:|Error " build.log | cut -c1-200 | head -20
+            exit 1
+          fi
+      - name: Smoke test (start, answer, stop)
+        run: |
+          sudo apt-get install -y -q libsdl2-2.0-0 > /dev/null
+          mkdir smoke && cd smoke && unzip -q ../dist/freehunt1943-server.zip
+          cd FreeHunt1943Server && timeout 120 ./freehunt1943-server.x86_64 --dedicated server.cfg --sv-name "SMOKE TEST" --sv-visibility lan --autotest 600 > out.json
+          head -3 out.json | cut -c1-200
+          grep -q '"event":"server start"' out.json && grep -q '"event":"server stop"' out.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: server
+          path: dist/freehunt1943-server.zip
+          retention-days: 1
+
   windows-smoke:
     # Starts the built game on a real Windows machine before anything is published: no graphics chip there, so
     # Mesa's software OpenGL (mesa-dist-win) stands in for the driver. Fails on a crash, no picture or a FAIL line.
@@ -198,7 +235,7 @@ jobs:
           }
 
   publish:
-    needs: [version, portmaster, android, windows, windows-smoke]
+    needs: [version, portmaster, android, windows, windows-smoke, server]
     if: ${{ !inputs.dry_run }}
     runs-on: ubuntu-24.04
     env:
@@ -221,6 +258,7 @@ jobs:
           cp out/portmaster/freehunt1943.zip files/freehunt1943.zip
           cp out/android/freehunt1943-debug.apk files/free-hunt-1943.apk
           cp out/windows/freehunt1943-windows.zip files/freehunt1943-windows.zip
+          cp out/server/freehunt1943-server.zip files/freehunt1943-server.zip
           # checksums the game's updaters check a download against (issue #125)
           (cd files && sha256sum freehunt1943.zip > freehunt1943.zip.sha256 && sha256sum freehunt1943-windows.zip > freehunt1943-windows.zip.sha256)
           ls -la files
@@ -241,6 +279,8 @@ jobs:
             echo "**Android:** download and open \`free-hunt-1943.apk\`."
             echo
             echo "**Windows:** download \`freehunt1943-windows.zip\`, unzip it anywhere and run \`FreeHunt1943\\freehunt1943.exe\`."
+            echo
+            echo "**Dedicated server** (Linux x86-64 / ARM64, Windows): download \`freehunt1943-server.zip\`, unzip, set a name in \`server.cfg\` and see its \`README.md\`."
             echo
             echo "Found a bug? [Report it here](https://github.com/$GH_REPO/issues/new/choose)."
           } > notes.md
